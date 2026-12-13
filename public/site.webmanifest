@@ -1,0 +1,17 @@
+{
+  "name": "Juliani Soares Advocacia",
+  "short_name": "Juliani Soares",
+  "description": "Advocacia especializada em Direito Imobiliário, Regularização de Imóveis, Usucapião, Tributos Imobiliários, Inventário e Planejamento Patrimonial em Porto Belo/SC e Costa Esmeralda.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1E1C",
+  "theme_color": "#0F1E1C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -114,6 +114,9 @@ export function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
                       <p className="mt-0.5 text-[10px] tracking-[0.2em] text-[#DEC292]/70 uppercase">
                         {area.categoryLabel}
                       </p>
+                      <p className="mt-1 text-xs text-[#F4EFE6]/55 font-light line-clamp-1">
+                        {area.summary}
+                      </p>
                     </div>
                   </div>
 
@@ -136,7 +139,9 @@ export function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
             <div className="relative h-52 w-full overflow-hidden">
               <img
                 src="/images/notarial-seal-blueprint.jpg"
-                alt="Planta arquitetônica, escala de bronze e dossiê jurídico"
+                alt="Planta topográfica imobiliária, régua de bronze e dossiê de regularização de imóveis e usucapião em Santa Catarina"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover object-center"
               />
               <div

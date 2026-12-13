@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize o domínio abaixo após publicar o domínio definitivo
+Sitemap: https://julianisoares.adv.br/sitemap.xml

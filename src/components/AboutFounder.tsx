@@ -39,7 +39,9 @@ export function AboutFounder() {
                 <div className="relative aspect-[4/4.6] sm:aspect-[4/4.8] w-full overflow-hidden bg-[#162B28]">
                   <img
                     src="/images/coastal-villa-architecture.jpg"
-                    alt="Residência contemporânea no Litoral Catarinense representando o patrimônio imobiliário protegido pelo escritório"
+                    alt="Residência contemporânea no Litoral Catarinense representando regularização de imóveis e proteção patrimonial em Porto Belo/SC"
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover object-center"
                   />
                   <div

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AboutFounder } from './components/AboutFounder';
 import { ArticleModal } from './components/ArticleModal';
 import { CaseTriage } from './components/CaseTriage';
@@ -16,10 +16,23 @@ import { ProcessMethod } from './components/ProcessMethod';
 import { TestimonialsBand } from './components/TestimonialsBand';
 import type { LegalArticle, PracticeArea } from './data/siteContent';
 
+const DEFAULT_TITLE =
+  'Juliani Soares Advocacia | Advogada Imobiliária, Usucapião e Regularização em Porto Belo/SC';
+
 export default function App() {
   const [selectedArea, setSelectedArea] = useState<PracticeArea | null>(null);
   const [selectedArticle, setSelectedArticle] = useState<LegalArticle | null>(null);
   const [privacyOpen, setPrivacyOpen] = useState(false);
+
+  useEffect(() => {
+    if (selectedArticle) {
+      document.title = `${selectedArticle.title} | Juliani Soares Advocacia`;
+    } else if (selectedArea) {
+      document.title = `${selectedArea.title} | Juliani Soares Advocacia`;
+    } else {
+      document.title = DEFAULT_TITLE;
+    }
+  }, [selectedArea, selectedArticle]);
 
   return (
     <div className="min-h-screen bg-[#F4EFE6] text-[#111D1B] overflow-x-clip">

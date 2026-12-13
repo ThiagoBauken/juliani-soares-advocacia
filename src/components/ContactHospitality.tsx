@@ -36,7 +36,9 @@ export function ContactHospitality() {
             <div className="relative aspect-[16/10] w-full overflow-hidden">
               <img
                 src="/images/boutique-office-lounge.jpg"
-                alt="Ambiente sereno e reservado representando o atendimento jurídico digital da Juliani Soares Advocacia"
+                alt="Ambiente privativo simbolizando atendimento jurídico 100% online da Juliani Soares Advocacia para Porto Belo e Costa Esmeralda/SC"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover object-center"
               />
               <div
@@ -57,7 +59,7 @@ export function ContactHospitality() {
             </div>
 
             <div className="p-6 sm:p-8 space-y-5 flex-1 flex flex-col justify-between">
-              <div className="space-y-4 text-sm text-[#F4EFE6]/84 font-light">
+              <address className="not-italic space-y-4 text-sm text-[#F4EFE6]/84 font-light">
                 <div className="flex items-center gap-3">
                   <Phone className="h-4 w-4 shrink-0 text-[#DEC292]" strokeWidth={1.6} />
                   <a
@@ -89,7 +91,7 @@ export function ContactHospitality() {
                     ))}
                   </div>
                 </div>
-              </div>
+              </address>
 
               <div className="pt-2 flex flex-col sm:flex-row gap-3">
                 <a

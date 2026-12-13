@@ -34,6 +34,8 @@ export function Hero() {
           <motion.img
             src="/images/hero-porto-belo.jpg"
             alt="Vista panorâmica ao entardecer da baía de Porto Belo e Costa Esmeralda em Santa Catarina"
+            fetchPriority="high"
+            decoding="async"
             initial={{ scale: 1.05 }}
             animate={{ scale: 1.0 }}
             transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
@@ -83,7 +85,9 @@ export function Hero() {
                   <div className="relative aspect-[4/3.55] w-full overflow-hidden bg-[#C7C6C4]">
                     <img
                       src="/images/juliani-soares.jpg"
-                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
+                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário, Usucapião e Regularização de Imóveis em Porto Belo/SC"
+                      fetchPriority="high"
+                      decoding="async"
                       className="portrait-refined h-full w-full object-cover object-top"
                     />
                     <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0F1E1C]/85 via-[#0F1E1C]/30 to-transparent" />
@@ -167,7 +171,9 @@ export function Hero() {
                   <div className="relative aspect-[4/4.8] w-full overflow-hidden bg-[#C7C6C4]">
                     <img
                       src="/images/juliani-soares.jpg"
-                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
+                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário, Usucapião e Regularização de Imóveis em Porto Belo/SC"
+                      fetchPriority="high"
+                      decoding="async"
                       className="portrait-refined h-full w-full object-cover object-top"
                     />
                     <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0F1E1C]/45 via-transparent to-transparent" />

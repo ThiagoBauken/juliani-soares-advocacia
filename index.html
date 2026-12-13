@@ -3,26 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Juliani Soares Advocacia | Direito Imobiliário &amp; Patrimonial em Porto Belo/SC</title>
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Juliani Soares Advocacia | Advogada Imobiliária, Usucapião e Regularização em Porto Belo/SC</title>
     <meta
       name="description"
-      content="Advocacia boutique especializada em Regularização de Imóveis, Usucapião Extrajudicial, Tributos Imobiliários, Inventário e Planejamento Patrimonial em Porto Belo e Costa Esmeralda/SC."
+      content="Advogada especialista em Direito Imobiliário, Usucapião Extrajudicial, Regularização de Imóveis sem Escritura, ITBI/ITCMD, Inventário em Cartório e Planejamento Patrimonial em Porto Belo, Bombinhas, Itapema e Costa Esmeralda/SC. Atendimento 100% online."
     />
-    <meta name="author" content="Juliani Soares Advocacia" />
+    <meta
+      name="keywords"
+      content="advogada direito imobiliário Porto Belo, regularização de imóveis Porto Belo SC, usucapião extrajudicial Santa Catarina, imóvel sem escritura Porto Belo, contrato de gaveta regularização, inventário em cartório SC, planejamento patrimonial, revisão ITBI ITCMD Porto Belo, advogada imobiliária Costa Esmeralda Itapema Bombinhas"
+    />
+    <meta name="author" content="Dra. Juliani Soares — Juliani Soares Advocacia" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
     <meta name="theme-color" content="#0F1E1C" />
 
-    <!-- Open Graph -->
+    <!-- Local SEO Geo Meta Tags (Porto Belo / Costa Esmeralda, SC) -->
+    <meta name="geo.region" content="BR-SC" />
+    <meta name="geo.placename" content="Porto Belo, Santa Catarina" />
+    <meta name="geo.position" content="-27.1578;-48.5536" />
+    <meta name="ICBM" content="-27.1578, -48.5536" />
+
+    <!-- Canonical URL (atualize após configurar o domínio definitivo) -->
+    <link rel="canonical" href="https://julianisoares.adv.br/" />
+
+    <!-- Open Graph / WhatsApp / LinkedIn / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Juliani Soares Advocacia | Direito Imobiliário & Patrimonial" />
+    <meta property="og:site_name" content="Juliani Soares Advocacia" />
+    <meta property="og:url" content="https://julianisoares.adv.br/" />
+    <meta
+      property="og:title"
+      content="Juliani Soares Advocacia | Direito Imobiliário, Usucapião e Patrimônio em Porto Belo/SC"
+    />
     <meta
       property="og:description"
-      content="Patrimônio regularizado. Família protegida. Advocacia imobiliária, registral e sucessória em Porto Belo/SC e Litoral Catarinense."
+      content="Patrimônio regularizado. Família protegida. Regularização de imóveis, usucapião em cartório, tributos imobiliários e inventário em Porto Belo/SC e Costa Esmeralda. Atendimento 100% online."
     />
-    <meta property="og:image" content="/images/juliani-soares.jpg" />
+    <meta property="og:image" content="https://julianisoares.adv.br/images/juliani-soares.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
+    />
 
-    <!-- Favicon -->
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Juliani Soares Advocacia | Direito Imobiliário e Patrimonial em Porto Belo/SC"
+    />
+    <meta
+      name="twitter:description"
+      content="Regularização de imóveis, usucapião extrajudicial, ITBI/ITCMD, inventário e planejamento patrimonial na Costa Esmeralda/SC. Atendimento 100% online."
+    />
+    <meta name="twitter:image" content="https://julianisoares.adv.br/images/juliani-soares.jpg" />
+
+    <!-- Favicon & Manifest -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- LCP Preload for Core Web Vitals -->
+    <link rel="preload" as="image" href="/images/hero-porto-belo.jpg" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/juliani-soares.jpg" fetchpriority="high" />
 
     <!-- Editorial Typography: Cormorant Garamond + Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,22 +77,172 @@
       rel="stylesheet"
     />
 
-    <!-- Structured Data (Local LegalService) -->
+    <!-- Rich Structured Data (@graph: WebSite + LegalService + Attorney + FAQPage + Articles) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "LegalService",
-        "name": "Juliani Soares Advocacia",
-        "description": "Atuação especializada em Direito Imobiliário, Regularização de Imóveis, Usucapião, Tributos Imobiliários, Planejamento Patrimonial, Inventário e Direito de Família em Porto Belo/SC e Costa Esmeralda.",
-        "telephone": "+55-47-99293-7200",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Porto Belo",
-          "addressRegion": "SC",
-          "addressCountry": "BR"
-        },
-        "areaServed": ["Porto Belo", "Balneário Perequê", "Bombinhas", "Itapema", "Tijucas", "Itajaí", "Balneário Camboriú", "Santa Catarina"],
-        "priceRange": "$$$"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://julianisoares.adv.br/#website",
+            "url": "https://julianisoares.adv.br/",
+            "name": "Juliani Soares Advocacia",
+            "inLanguage": "pt-BR",
+            "description": "Direito Imobiliário, Regularização de Imóveis, Usucapião, Tributos Imobiliários, Inventário e Planejamento Patrimonial em Porto Belo/SC e Costa Esmeralda."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://julianisoares.adv.br/#attorney",
+            "name": "Dra. Juliani Soares",
+            "jobTitle": "Advogada Especialista em Direito Imobiliário e Patrimonial",
+            "image": "https://julianisoares.adv.br/images/juliani-soares.jpg",
+            "worksFor": { "@id": "https://julianisoares.adv.br/#legalservice" },
+            "knowsAbout": [
+              "Direito Imobiliário",
+              "Usucapião Extrajudicial e Judicial",
+              "Regularização de Imóveis",
+              "Adjudicação Compulsória",
+              "Direito Registral e Notarial",
+              "Tributos Imobiliários (IPTU, ITBI, ITCMD)",
+              "Planejamento Patrimonial e Sucessório",
+              "Inventário Extrajudicial em Cartório",
+              "Direito de Família e Contratos Imobiliários"
+            ]
+          },
+          {
+            "@type": "LegalService",
+            "@id": "https://julianisoares.adv.br/#legalservice",
+            "name": "Juliani Soares Advocacia",
+            "url": "https://julianisoares.adv.br/",
+            "image": "https://julianisoares.adv.br/images/juliani-soares.jpg",
+            "description": "Atuação jurídica especializada em Direito Imobiliário, Regularização de Imóveis, Usucapião Judicial e Extrajudicial, Retificação de Área, Tributos Imobiliários (IPTU, ITBI e ITCMD), Planejamento Patrimonial, Inventário e Direito de Família com atendimento 100% online e atuação nos cartórios de Porto Belo/SC e Litoral Catarinense.",
+            "telephone": "+55-47-99293-7200",
+            "email": "contato@julianisoares.adv.br",
+            "founder": { "@id": "https://julianisoares.adv.br/#attorney" },
+            "priceRange": "$$$",
+            "areaServed": [
+              { "@type": "City", "name": "Porto Belo", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "City", "name": "Bombinhas", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "City", "name": "Itapema", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "City", "name": "Tijucas", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "City", "name": "Itajaí", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "City", "name": "Balneário Camboriú", "containedInPlace": { "@type": "State", "name": "Santa Catarina" } },
+              { "@type": "State", "name": "Santa Catarina" },
+              { "@type": "Country", "name": "Brasil" }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+55-47-99293-7200",
+              "contactType": "customer service",
+              "availableLanguage": ["Portuguese"],
+              "areaServed": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:00",
+                "closes": "18:00"
+              }
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Áreas de Atuação Jurídica",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Usucapião Judicial e Extrajudicial em SC", "description": "Obtenção da propriedade definitiva e abertura de matrícula em cartório ou via judicial." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Regularização de Imóveis em Porto Belo e Litoral Catarinense", "description": "Regularização de imóveis sem habite-se, sem matrícula, adjudicação compulsória e averbações." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Retificação de Área e Desmembramento", "description": "Correção de metragens em matrícula, unificação e desmembramento de terrenos." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Planejamento Patrimonial e Holdings", "description": "Proteção de bens familiares, doação com usufruto e governança sucessória." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tributos Imobiliários (IPTU, ITBI e ITCMD)", "description": "Revisão de base de cálculo, defesa contra arbitramentos e restituição de impostos." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Inventário e Partilha Extrajudicial e Judicial", "description": "Condução ágil de inventários em cartório com regularização de matrículas." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Divórcio e Direito de Família", "description": "Divórcios consensuais e litigiosos, partilha patrimonial e pactos antenupciais." } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Análise e Elaboração de Contratos Imobiliários", "description": "Compra e venda, permuta, locação e due diligence documental preventiva." } }
+              ]
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://julianisoares.adv.br/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quanto tempo demora uma Usucapião em Cartório?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A usucapião extrajudicial costuma levar de 6 a 18 meses, variando conforme a complexidade documental, a emissão de planta e ART, e o prazo de resposta dos confrontantes. Realizamos uma triagem inicial criteriosa para apresentar a estimativa realista do seu imóvel."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como regularizar um imóvel sem escritura em Porto Belo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Analisamos a origem da posse, a cadeia de contratos e a matrícula existente no Registro de Imóveis. A partir desse diagnóstico, indicamos a rota mais segura e célere: adjudicação compulsória extrajudicial, usucapião em cartório ou regularização administrativa junto à prefeitura e ao cartório."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como economizar de forma legal no pagamento do ITCMD e do ITBI?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Com planejamento tributário e sucessório antecipado é possível verificar a base de cálculo correta, afastar arbitramentos indevidos, aplicar isenções previstas em lei e evitar multas. Também analisamos casos de restituição de valores pagos a maior."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "É possível fazer Inventário em Cartório (Extrajudicial)?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sim. Quando há consenso entre os herdeiros quanto à partilha, o inventário extrajudicial é lavrado por escritura pública em cartório, oferecendo prazo e custos significativamente menores do que o trâmite judicial tradicional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como funciona o atendimento 100% online para imóveis em Porto Belo e região?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Todo o atendimento é realizado com agilidade e sigilo por videoconferência e WhatsApp, com assinaturas digitais válidas juridicamente. Cuidamos dos trâmites junto aos cartórios de registro de imóveis, tabelionatos e prefeituras de Porto Belo e do Litoral Catarinense — inclusive para proprietários que moram em outras cidades ou no exterior."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Tenho apenas um contrato de gaveta. Corro risco de perder meu imóvel?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O contrato particular sem registro na matrícula não transfere formalmente a propriedade e deixa o imóvel vulnerável a dívidas ou falecimento do antigo dono. A boa notícia é que existem instrumentos jurídicos eficazes para regularizar definitivamente essa aquisição — quanto antes iniciar o diagnóstico, menor o risco."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://julianisoares.adv.br/#articles",
+            "name": "Notas Técnicas de Direito Imobiliário e Patrimonial em SC",
+            "itemListElement": [
+              {
+                "@type": "Article",
+                "position": 1,
+                "headline": "Usucapião extrajudicial em Santa Catarina: quando é possível obter a escritura direto em cartório",
+                "author": { "@id": "https://julianisoares.adv.br/#attorney" },
+                "inLanguage": "pt-BR"
+              },
+              {
+                "@type": "Article",
+                "position": 2,
+                "headline": "ITBI e ITCMD na compra de imóveis e inventários: como evitar cobranças acima do valor legal",
+                "author": { "@id": "https://julianisoares.adv.br/#attorney" },
+                "inLanguage": "pt-BR"
+              },
+              {
+                "@type": "Article",
+                "position": 3,
+                "headline": "Imóvel sem escritura ou sem habite-se em Porto Belo: qual o melhor caminho jurídico para regularizar",
+                "author": { "@id": "https://julianisoares.adv.br/#attorney" },
+                "inLanguage": "pt-BR"
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>

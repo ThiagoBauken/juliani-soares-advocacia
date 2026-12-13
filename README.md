@@ -38,4 +38,11 @@ Edite `SITE_CONFIG` em `src/data/siteContent.ts` para atualizar:
 - `oabLabel`: número completo da inscrição na OAB/SC
 - `email`: e-mail institucional
 - `instagramUrl`: link do Instagram
-- `officeHours`: horários de atendimento presencial e online
+- `officeHours`: horários de atendimento
+
+## Checklist Pós-Publicação (SEO)
+
+1. Substitua `https://julianisoares.adv.br` pelo domínio final em `index.html`, `public/robots.txt` e `public/sitemap.xml`.
+2. Cadastre o domínio no **Google Search Console** e envie `/sitemap.xml`.
+3. Mantenha o perfil do **Google Meu Negócio** com área de atendimento configurada para Porto Belo, Bombinhas, Itapema e Litoral Catarinense apontando para o site.
+

@@ -25,45 +25,48 @@ export function EditorialHeading({
       className={`${isCentered ? 'text-center mx-auto max-w-3xl' : 'text-left max-w-2xl'} ${className}`}
     >
       <div
-        className={`inline-flex items-center gap-3 text-[11px] font-medium tracking-[0.28em] uppercase ${
-          isDark ? 'text-[#D4BA8B]' : 'text-[#6E2E2D]'
+        className={`inline-flex items-center gap-2.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.24em] uppercase ${
+          isDark ? 'text-[#C8A96E]' : 'text-[#8E6E3A]'
         }`}
       >
         <span
-          className={`h-px w-8 ${isDark ? 'bg-[#D4BA8B]/60' : 'bg-[#6E2E2D]/50'}`}
+          className={`h-px w-6 sm:w-8 ${isDark ? 'bg-[#C8A96E]/65' : 'bg-[#8E6E3A]/55'}`}
           aria-hidden="true"
         />
         <span>{eyebrow}</span>
         {isCentered && (
           <span
-            className={`h-px w-8 ${isDark ? 'bg-[#D4BA8B]/60' : 'bg-[#6E2E2D]/50'}`}
+            className={`h-px w-6 sm:w-8 ${isDark ? 'bg-[#C8A96E]/65' : 'bg-[#8E6E3A]/55'}`}
             aria-hidden="true"
           />
         )}
       </div>
 
       <h2
-        className={`mt-4 font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-normal leading-[1.06] tracking-[-0.015em] ${
-          isDark ? 'text-[#F7F4EF]' : 'text-[#1A1615]'
+        className={`mt-3.5 font-display text-[2rem] sm:text-4xl lg:text-[3.1rem] font-normal leading-[1.1] tracking-[-0.015em] ${
+          isDark ? 'text-[#F5F1EA]' : 'text-[#0B1926]'
         }`}
       >
-        <span className="block">{primary}</span>
+        <span>{primary}</span>
         {secondary && (
-          <span
-            className={`block italic font-normal ${
-              isDark ? 'text-[#DFC99F]' : 'text-[#6E2E2D]'
-            }`}
-          >
-            {secondary}
-          </span>
+          <>
+            {' '}
+            <span
+              className={`italic font-normal ${
+                isDark ? 'text-[#DFC48E]' : 'text-[#8E6E3A]'
+              }`}
+            >
+              {secondary}
+            </span>
+          </>
         )}
       </h2>
 
       {subtitle && (
         <p
-          className={`mt-5 text-sm sm:text-[15px] leading-relaxed font-light ${
+          className={`mt-4 text-sm sm:text-[15px] leading-relaxed font-light ${
             isCentered ? 'mx-auto max-w-2xl' : 'max-w-xl'
-          } ${isDark ? 'text-[#F7F4EF]/75' : 'text-[#5C5450]'}`}
+          } ${isDark ? 'text-[#F5F1EA]/76' : 'text-[#52606E]'}`}
         >
           {subtitle}
         </p>

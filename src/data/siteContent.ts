@@ -77,18 +77,14 @@ export function buildWhatsappUrl(customMessage?: string): string {
   return `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(message)}`;
 }
 
-export const NAV_LINKS_LEFT = [
+export const NAV_LINKS = [
   { label: 'Início', href: '#inicio' },
+  { label: 'Especialidades', href: '#especialidades' },
   { label: 'O Escritório', href: '#escritorio' },
-  { label: 'Atuação', href: '#atuacao' },
-  { label: 'Método', href: '#metodo' },
-];
-
-export const NAV_LINKS_RIGHT = [
-  { label: 'Conteúdo', href: '#conteudo' },
   { label: 'Avaliações', href: '#avaliacoes' },
+  { label: 'Conteúdo', href: '#conteudo' },
+  { label: 'Localização', href: '#localizacao' },
   { label: 'FAQ', href: '#faq' },
-  { label: 'Contato', href: '#contato' },
 ];
 
 export const INSTITUTIONAL_PILLARS = [

@@ -1,125 +1,65 @@
 interface MonogramProps {
-  variant?: 'hero' | 'compact' | 'footer';
+  variant?: 'header' | 'footer';
   className?: string;
 }
 
-export function Monogram({ variant = 'hero', className = '' }: MonogramProps) {
-  if (variant === 'compact') {
-    return (
-      <div className={`flex items-center gap-3 ${className}`}>
-        <svg
-          width="34"
-          height="34"
-          viewBox="0 0 44 44"
-          fill="none"
-          aria-hidden="true"
-          className="shrink-0"
-        >
-          <rect
-            x="0.75"
-            y="0.75"
-            width="42.5"
-            height="42.5"
-            stroke="#D4BA8B"
-            strokeOpacity="0.65"
-            strokeWidth="1"
-          />
-          <text
-            x="22"
-            y="29"
-            textAnchor="middle"
-            fill="#F7F4EF"
-            fontFamily="'Cormorant Garamond', Georgia, serif"
-            fontSize="21"
-            fontWeight="500"
-            letterSpacing="1.5"
-          >
-            JS
-          </text>
-        </svg>
-        <div className="flex flex-col leading-none">
-          <span className="font-display text-base tracking-[0.22em] text-[#F7F4EF] uppercase">
-            Juliani Soares
-          </span>
-          <span className="mt-1 text-[9px] font-medium tracking-[0.32em] text-[#D4BA8B] uppercase">
-            Advocacia
-          </span>
-        </div>
-      </div>
-    );
-  }
+export function Monogram({ variant = 'header', className = '' }: MonogramProps) {
+  const isFooter = variant === 'footer';
 
-  if (variant === 'footer') {
-    return (
-      <div className={`flex flex-col items-start ${className}`}>
-        <svg
-          width="68"
-          height="52"
-          viewBox="0 0 88 64"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M10 6H78M10 58H78"
-            stroke="#EFE3C8"
-            strokeOpacity="0.45"
-            strokeWidth="1"
-          />
-          <text
-            x="44"
-            y="45"
-            textAnchor="middle"
-            fill="#F7F4EF"
-            fontFamily="'Cormorant Garamond', Georgia, serif"
-            fontSize="44"
-            fontWeight="400"
-            letterSpacing="4"
-          >
-            JS
-          </text>
-        </svg>
-        <span className="mt-2 font-display text-lg tracking-[0.26em] text-[#F7F4EF] uppercase">
-          Juliani Soares
-        </span>
-        <span className="mt-0.5 text-[10px] tracking-[0.3em] text-[#EFE3C8]/85 uppercase">
-          Advocacia Imobiliária &amp; Patrimonial
-        </span>
-      </div>
-    );
-  }
-
-  // Hero monumental centered architectural crest (PWA-inspired)
   return (
-    <div className={`flex flex-col items-center text-center select-none ${className}`}>
+    <div className={`flex items-center gap-3 select-none ${className}`}>
       <svg
-        width="84"
-        height="58"
-        viewBox="0 0 110 74"
+        width={isFooter ? 42 : 38}
+        height={isFooter ? 42 : 38}
+        viewBox="0 0 46 46"
         fill="none"
         aria-hidden="true"
-        className="transition-transform duration-500"
+        className="shrink-0"
       >
-        <line x1="20" y1="6" x2="90" y2="6" stroke="#D4BA8B" strokeOpacity="0.55" strokeWidth="1" />
+        <rect
+          x="0.75"
+          y="0.75"
+          width="44.5"
+          height="44.5"
+          stroke="#C8A96E"
+          strokeOpacity="0.8"
+          strokeWidth="1"
+        />
+        <rect
+          x="3.75"
+          y="3.75"
+          width="38.5"
+          height="38.5"
+          stroke="#C8A96E"
+          strokeOpacity="0.25"
+          strokeWidth="0.75"
+        />
         <text
-          x="55"
-          y="53"
+          x="23"
+          y="30"
           textAnchor="middle"
-          fill="#F7F4EF"
+          fill="#F5F1EA"
           fontFamily="'Cormorant Garamond', Georgia, serif"
-          fontSize="54"
-          fontWeight="400"
-          letterSpacing="6"
+          fontSize="22"
+          fontWeight="500"
+          letterSpacing="1.5"
         >
           JS
         </text>
-        <line x1="20" y1="68" x2="90" y2="68" stroke="#D4BA8B" strokeOpacity="0.55" strokeWidth="1" />
       </svg>
-      <span className="mt-2 font-display text-[15px] tracking-[0.3em] text-[#F7F4EF] uppercase leading-tight">
-        Juliani Soares
-      </span>
-      <span className="mt-0.5 text-[9px] font-medium tracking-[0.34em] text-[#D4BA8B] uppercase">
-        Advocacia Imobiliária
-      </span>
+
+      <div className="flex flex-col leading-none">
+        <span
+          className={`font-display tracking-[0.18em] text-[#F5F1EA] uppercase ${
+            isFooter ? 'text-lg sm:text-xl' : 'text-[15px] sm:text-[17px]'
+          }`}
+        >
+          Juliani Soares
+        </span>
+        <span className="mt-1 text-[9px] font-medium tracking-[0.32em] text-[#C8A96E] uppercase">
+          Advocacia
+        </span>
+      </div>
     </div>
   );
 }

@@ -1,82 +1,101 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, FileText } from 'lucide-react';
 import { PROCESS_STEPS, buildWhatsappUrl } from '../data/siteContent';
 import { EditorialHeading } from './EditorialHeading';
 
+const HELPFUL_DOCS = [
+  'Matrícula atualizada ou contrato de compra e venda',
+  'Carnês de IPTU, contas de água ou luz antigas',
+  'Planta, croqui ou memorial do terreno (se houver)',
+  'Certidões pessoais ou documentos de herdeiros',
+];
+
 export function ProcessMethod() {
   return (
-    <section id="metodo" className="relative bg-[#141110] py-24 sm:py-28 lg:py-36 text-[#F7F4EF]">
-      <div className="mx-auto max-w-[1360px] px-5 sm:px-8 lg:px-12">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+    <section id="metodo" className="relative bg-[#0B1926] py-16 sm:py-24 lg:py-28 text-[#F5F1EA]">
+      <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <EditorialHeading
-            eyebrow="Método de Atuação"
+            eyebrow="Como Funciona"
             primary="Três etapas até a sua"
             secondary="tranquilidade jurídica."
             theme="dark"
             align="left"
           />
 
-          <p className="max-w-md text-sm leading-relaxed text-[#F7F4EF]/70 font-light lg:pb-1">
-            Um fluxo claro, reservado e previsível — desenhado para que você acompanhe cada
-            documento e decisão sem surpresas ao longo do procedimento.
+          <p className="max-w-md text-sm leading-relaxed text-[#F5F1EA]/72 font-light lg:pb-1">
+            Um fluxo claro, reservado e previsível — priorizando soluções extrajudiciais em
+            cartório sempre que a lei permitir.
           </p>
         </div>
 
         {/* 3 Architectural Steps */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-12">
+        <div className="mt-12 sm:mt-14 grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-10">
           {PROCESS_STEPS.map((step, idx) => (
             <motion.div
               key={step.number}
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.65, delay: idx * 0.1 }}
-              className="flex flex-col justify-between border-t border-[#D4BA8B]/35 pt-8"
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.55, delay: idx * 0.08 }}
+              className="flex flex-col justify-between border-t border-[#C8A96E]/45 bg-[#112436]/55 p-6 sm:p-7"
             >
               <div>
                 <div className="flex items-baseline justify-between">
-                  <span className="font-display text-5xl font-normal text-[#D4BA8B]/90 leading-none">
+                  <span className="font-display text-4xl sm:text-5xl font-normal text-[#E4CFA3] leading-none">
                     {step.number}
                   </span>
-                  <span className="text-[10px] tracking-[0.26em] text-[#F7F4EF]/45 uppercase">
+                  <span className="text-[10px] tracking-[0.24em] text-[#F5F1EA]/45 uppercase">
                     Etapa {step.number}
                   </span>
                 </div>
 
-                <h3 className="mt-6 font-display text-2xl sm:text-[1.75rem] font-normal text-[#F7F4EF] leading-snug">
+                <h3 className="mt-5 font-display text-2xl font-normal text-[#F5F1EA] leading-snug">
                   {step.title}
                 </h3>
 
-                <p className="mt-4 text-sm leading-[1.8] text-[#F7F4EF]/74 font-light">
+                <p className="mt-3 text-sm leading-[1.76] text-[#F5F1EA]/75 font-light">
                   {step.description}
                 </p>
               </div>
 
-              <div className="mt-8 border-t border-[#F7F4EF]/10 pt-4">
-                <span className="block text-[10px] font-medium tracking-[0.22em] text-[#D4BA8B] uppercase">
+              <div className="mt-6 border-t border-[#F5F1EA]/12 pt-4">
+                <span className="block text-[10px] font-semibold tracking-[0.2em] text-[#C8A96E] uppercase">
                   Entrega prevista
                 </span>
-                <p className="mt-1 text-xs text-[#F7F4EF]/85 font-light">{step.deliverable}</p>
+                <p className="mt-1 text-xs text-[#F5F1EA]/86 font-light">{step.deliverable}</p>
               </div>
             </motion.div>
           ))}
         </div>
 
-        {/* Subtle Bottom Invitation Strip */}
-        <div className="mt-16 border-t border-[#F7F4EF]/15 pt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <p className="font-display text-2xl sm:text-[1.75rem] italic text-[#EFE3C8]">
-            Tem uma matrícula pendente, um imóvel sem escritura ou um inventário a iniciar?
-          </p>
+        {/* Helpful Documents Strip (Removes client anxiety before first contact) */}
+        <div className="mt-10 sm:mt-12 border border-[#C8A96E]/28 bg-[#12263A]/60 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3">
+            <div className="inline-flex items-center gap-2 text-[10.5px] font-semibold tracking-[0.22em] text-[#C8A96E] uppercase">
+              <FileText className="h-4 w-4" strokeWidth={1.6} />
+              <span>Documentos úteis para agilizar a primeira análise (se você tiver)</span>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 text-xs text-[#F5F1EA]/80 font-light">
+              {HELPFUL_DOCS.map((doc) => (
+                <div key={doc} className="flex items-center gap-2">
+                  <span className="h-1.5 w-1.5 shrink-0 bg-[#C8A96E]" aria-hidden="true" />
+                  <span>{doc}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
           <a
             href={buildWhatsappUrl(
-              'Olá, Dra. Juliani! Gostaria de solicitar uma triagem inicial para o meu imóvel ou questão patrimonial.'
+              'Olá, Dra. Juliani! Gostaria de enviar os dados do meu imóvel para uma análise inicial.'
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-architectural shrink-0 inline-flex items-center gap-3 border border-[#D4BA8B] px-7 py-3.5 text-xs font-medium tracking-[0.2em] text-[#EFE3C8] uppercase hover:bg-[#D4BA8B] hover:text-[#141110]"
+            className="btn-editorial shrink-0 inline-flex min-h-[48px] items-center justify-center gap-2.5 bg-[#C8A96E] px-6 py-3.5 text-[11.5px] font-semibold tracking-[0.16em] text-[#0B1926] uppercase hover:bg-[#E4CFA3]"
           >
-            <span>Solicitar Triagem Inicial</span>
-            <ArrowUpRight className="h-4 w-4" strokeWidth={1.6} />
+            <span>Iniciar Análise</span>
+            <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
           </a>
         </div>
       </div>

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-obsidian: #141110;
+  --color-obsidian-soft: #1C1817;
+  --color-bordeaux: #6E2E2D;
+  --color-bordeaux-deep: #4A1E1D;
+  --color-rosewood: #683534;
+  --color-champagne: #D4BA8B;
+  --color-champagne-light: #EFE3C8;
+  --color-alabaster: #F7F4EF;
+  --color-stone: #EDE8DF;
+  --color-ink: #1A1615;
+  --color-ink-muted: #5C5450;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle paper grain overlay for architectural stone surfaces */
+.architectural-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(26, 22, 21, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 22, 21, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Editorial button hover sweep */
+.btn-architectural {
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease, transform 0.25s ease;
+}
+
+/* Portrait harmonization on warm alabaster */
+.portrait-editorial {
+  filter: contrast(1.03) saturate(0.94);
+}
+
+/* Custom discreet scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #141110;
+}
+::-webkit-scrollbar-thumb {
+  background: #5C3A38;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8B4E4B;
+}

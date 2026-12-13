@@ -40,7 +40,7 @@ export function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
       className="relative bg-[#0F1E1C] py-16 sm:py-24 lg:py-32 text-[#F4EFE6]"
     >
       <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+        <div className="flex flex-col gap-7">
           <EditorialHeading
             eyebrow="Áreas de Atuação"
             primary="Especialidades construídas"
@@ -49,11 +49,11 @@ export function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
             align="left"
           />
 
-          {/* Horizontal Scrollable Category Filter Tabs */}
+          {/* Horizontal Scrollable Category Filter Tabs on Mobile / Full Visible Row on Desktop */}
           <div
             role="tablist"
             aria-label="Filtrar áreas de atuação"
-            className="flex items-center gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 pb-1"
+            className="flex items-center gap-2.5 overflow-x-auto lg:overflow-visible lg:flex-wrap no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 pb-1"
           >
             {PRACTICE_CATEGORIES.map((cat) => {
               const isActive = activeCategory === cat.id;

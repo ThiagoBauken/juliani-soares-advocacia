@@ -32,6 +32,21 @@ npm run build
 npm run preview
 ```
 
+## Deploy com Docker (Coolify / EasyPanel / VPS)
+
+```bash
+docker compose up -d --build
+```
+
+Ou construindo a imagem diretamente:
+
+```bash
+docker build -t juliani-soares-advocacia .
+docker run -d -p 8080:80 juliani-soares-advocacia
+```
+
+O container expõe a porta `80` via Nginx Alpine com compressão Gzip, cache imutável para `/assets/`, cabeçalhos de segurança e endpoint de healthcheck em `/healthz`.
+
 ## Personalização Rápida
 
 Edite `SITE_CONFIG` em `src/data/siteContent.ts` para atualizar:

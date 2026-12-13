@@ -19,9 +19,9 @@ const AUTHORITY_STRIP = [
     detail: 'Porto Belo, Bombinhas, Itapema e região',
   },
   {
-    value: 'Direto',
-    label: 'Atendimento Titular',
-    detail: 'Presencial no Centro ou 100% online',
+    value: 'Online',
+    label: 'Atendimento Digital',
+    detail: 'Videoconferência e WhatsApp para todo o país',
   },
 ];
 
@@ -29,7 +29,7 @@ export function Hero() {
   return (
     <section id="inicio" className="relative bg-[#F4EFE6]">
       {/* Top Cinematic Full-Bleed Costa Esmeralda Twilight Panorama */}
-      <div className="relative overflow-hidden bg-[#0F1E1C] text-[#F4EFE6] pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-28">
+      <div className="relative overflow-hidden bg-[#0F1E1C] text-[#F4EFE6] pt-22 pb-12 sm:pt-30 sm:pb-20 lg:pt-36 lg:pb-28">
         <div className="absolute inset-0">
           <motion.img
             src="/images/hero-porto-belo.jpg"
@@ -72,15 +72,15 @@ export function Hero() {
                 </span>
               </div>
 
-              <h1 className="mt-4 font-display text-[2.45rem] sm:text-5xl md:text-6xl lg:text-[4.3rem] font-normal leading-[1.03] tracking-[-0.02em] text-[#F4EFE6]">
+              <h1 className="mt-3 sm:mt-4 font-display text-[2.2rem] sm:text-5xl md:text-6xl lg:text-[3.6rem] xl:text-[4.3rem] font-normal leading-[1.03] tracking-[-0.02em] text-[#F4EFE6]">
                 Patrimônio regularizado.
-                <span className="block italic text-[#DEC292] mt-1">Família protegida.</span>
+                <span className="block italic text-[#DEC292] mt-0.5 sm:mt-1">Família protegida.</span>
               </h1>
 
-              {/* Mobile-First Editorial Portrait Card (Tightly framed right under H1 on phones) */}
-              <div className="mt-6 lg:hidden">
-                <div className="mx-auto max-w-[340px] border border-[#DEC292]/40 bg-[#F4EFE6] p-2 shadow-[0_22px_50px_rgba(0,0,0,0.45)]">
-                  <div className="relative aspect-[4/4.3] w-full overflow-hidden bg-[#C7C6C4]">
+              {/* Mobile-First Editorial Portrait Card (Tightly framed so primary CTA sits above the 844px fold) */}
+              <div className="mt-4 lg:hidden">
+                <div className="mx-auto max-w-[300px] border border-[#DEC292]/40 bg-[#F4EFE6] p-1.5 shadow-[0_20px_46px_rgba(0,0,0,0.45)]">
+                  <div className="relative aspect-[4/3.55] w-full overflow-hidden bg-[#C7C6C4]">
                     <img
                       src="/images/juliani-soares.jpg"
                       alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
@@ -105,7 +105,7 @@ export function Hero() {
                 </div>
               </div>
 
-              <p className="mt-5 sm:mt-6 max-w-xl text-[14.5px] sm:text-base leading-[1.78] text-[#F4EFE6]/84 font-light">
+              <p className="mt-4 sm:mt-6 max-w-xl text-[14px] sm:text-base leading-[1.68] sm:leading-[1.78] text-[#F4EFE6]/84 font-light">
                 Segurança jurídica para regularizar seu imóvel, conduzir usucapião em cartório,
                 otimizar tributos e estruturar a sucessão familiar em{' '}
                 <strong className="font-medium text-[#F4EFE6]">
@@ -115,7 +115,7 @@ export function Hero() {
               </p>
 
               {/* High-Conversion Architectural CTAs */}
-              <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <div className="mt-5 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-3.5">
                 <a
                   href={buildWhatsappUrl()}
                   target="_blank"
@@ -143,7 +143,7 @@ export function Hero() {
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <MapPin className="h-3.5 w-3.5 text-[#DEC292]" strokeWidth={1.6} />
-                  Centro de Porto Belo &amp; Online
+                  Atendimento 100% Online · Atuação em Porto Belo/SC e Região
                 </span>
               </div>
             </motion.div>
@@ -204,13 +204,13 @@ export function Hero() {
       {/* Architectural Authority Strip bridging Hero to Content */}
       <div className="border-b border-[#0F1E1C]/12 bg-[#EAE2D4]">
         <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-x-0 sm:divide-x divide-[#0F1E1C]/12">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-[#0F1E1C]/12">
             {AUTHORITY_STRIP.map((item) => (
-              <div key={item.label} className="py-5 sm:py-6 px-3 sm:px-6 first:pl-0 last:pr-0">
+              <div key={item.label} className="bg-[#EAE2D4] py-5 sm:py-6 px-3.5 sm:px-6">
                 <p className="font-display text-2xl sm:text-3xl font-medium text-[#0F1E1C] leading-none">
                   {item.value}
                 </p>
-                <p className="mt-1.5 text-[11px] font-semibold tracking-[0.16em] text-[#8A693A] uppercase">
+                <p className="mt-1.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.14em] sm:tracking-[0.16em] text-[#8A693A] uppercase">
                   {item.label}
                 </p>
                 <p className="mt-1 text-xs text-[#525E5B] font-light leading-snug">

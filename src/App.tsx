@@ -22,7 +22,7 @@ export default function App() {
   const [privacyOpen, setPrivacyOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#F4EFE6] text-[#111D1B]">
+    <div className="min-h-screen bg-[#F4EFE6] text-[#111D1B] overflow-x-clip">
       <Header />
 
       <main>

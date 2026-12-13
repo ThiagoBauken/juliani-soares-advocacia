@@ -56,12 +56,14 @@ export const SITE_CONFIG = {
   email: 'contato@julianisoares.adv.br',
   /** Atualize aqui o perfil do Instagram quando definido (deixe vazio para ocultar) */
   instagramUrl: '',
-  addressLine1: 'R. José Guerreiro Filho, 264 — Sala 04',
-  addressLine2: 'Centro, Porto Belo — SC · CEP 88210-000',
-  regionLabel: 'Porto Belo · Litoral Catarinense',
+  /** Defina como true no futuro caso o escritório volte a atender em endereço físico */
+  showPhysicalOffice: false,
+  addressLine1: 'Atendimento 100% Online',
+  addressLine2: 'Atuação em Porto Belo, Costa Esmeralda/SC e todo o Brasil',
+  regionLabel: 'Porto Belo · Costa Esmeralda · Online',
   officeHours: [
     { days: 'Segunda a Sexta-feira', hours: '09h às 12h · 13h30 às 18h' },
-    { days: 'Atendimento Online', hours: 'Consultoria agendada para todo o Brasil e exterior' },
+    { days: 'Modalidade', hours: 'Atendimento 100% digital por WhatsApp e videoconferência' },
   ],
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=R.+Jos%C3%A9+Guerreiro+Filho,+264+-+Centro,+Porto+Belo+-+SC,+88210-000',
@@ -83,7 +85,7 @@ export const NAV_LINKS = [
   { label: 'O Escritório', href: '#escritorio' },
   { label: 'Avaliações', href: '#avaliacoes' },
   { label: 'Conteúdo', href: '#conteudo' },
-  { label: 'Localização', href: '#localizacao' },
+  { label: 'Contato', href: '#contato' },
   { label: 'FAQ', href: '#faq' },
 ];
 
@@ -422,9 +424,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'faq-5',
-    question: 'Moro fora de Porto Belo ou no exterior. Posso ser atendido de forma 100% online?',
+    question: 'Como funciona o atendimento 100% online para imóveis em Porto Belo e região?',
     answer:
-      'Sim. Atendemos proprietários e investidores de todo o Brasil e do exterior que possuem imóveis em Porto Belo e no Litoral Catarinense. Consultas por videoconferência, assinaturas digitais e trâmites cartorários permitem conduzir todo o procedimento com segurança e relatórios periódicos.',
+      'Todo o atendimento é realizado com agilidade e sigilo por videoconferência e WhatsApp, com assinaturas digitais válidas juridicamente. Cuidamos dos trâmites junto aos cartórios de registro de imóveis, tabelionatos e prefeituras de Porto Belo e do Litoral Catarinense — inclusive para proprietários que moram em outras cidades ou no exterior.',
   },
   {
     id: 'faq-6',

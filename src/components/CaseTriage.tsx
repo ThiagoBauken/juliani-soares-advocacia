@@ -68,6 +68,7 @@ export function CaseTriage() {
                       <button
                         key={item.id}
                         type="button"
+                        aria-pressed={active}
                         onClick={() => setSituation(item.label)}
                         className={`btn-signature min-h-[46px] px-3.5 py-2.5 text-left text-xs leading-snug border cursor-pointer flex items-center gap-2 ${
                           active
@@ -100,6 +101,7 @@ export function CaseTriage() {
                       <button
                         key={loc}
                         type="button"
+                        aria-pressed={active}
                         onClick={() => setLocation(loc)}
                         className={`btn-signature min-h-[42px] px-3.5 py-2 text-xs border cursor-pointer ${
                           active
@@ -126,6 +128,7 @@ export function CaseTriage() {
                       <button
                         key={doc}
                         type="button"
+                        aria-pressed={active}
                         onClick={() => setDocStatus(doc)}
                         className={`btn-signature min-h-[42px] px-3.5 py-2 text-xs border cursor-pointer ${
                           active

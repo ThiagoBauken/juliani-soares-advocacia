@@ -65,7 +65,7 @@ export function AboutFounder() {
                 <div className="mt-3 pt-2 px-1">
                   <div className="flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.2em] text-[#8A693A] uppercase mb-2">
                     <MapPin className="h-3.5 w-3.5" strokeWidth={1.6} />
-                    <span>Cobertura Presencial &amp; Digital</span>
+                    <span>Atuação em Cartórios de SC · 100% Online</span>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {CITIES_SERVED.map((city) => (
@@ -130,7 +130,7 @@ export function AboutFounder() {
                       key={pillar.title}
                       type="button"
                       onClick={() => setActivePillar(idx)}
-                      className={`btn-signature min-h-[48px] px-3 py-3 text-center text-[11px] font-semibold tracking-[0.2em] uppercase cursor-pointer border-r last:border-r-0 border-[#0F1E1C]/12 ${
+                      className={`btn-signature min-h-[48px] px-2 sm:px-3 py-3 text-center text-[10px] sm:text-[11px] font-semibold tracking-[0.12em] sm:tracking-[0.2em] uppercase cursor-pointer border-r last:border-r-0 border-[#0F1E1C]/12 ${
                         active
                           ? 'bg-[#0F1E1C] text-[#DEC292]'
                           : 'bg-[#EAE2D4]/55 text-[#525E5B] hover:text-[#0F1E1C]'

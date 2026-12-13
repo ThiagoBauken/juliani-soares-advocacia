@@ -39,13 +39,13 @@ export function Header() {
           {/* Center Minimalist Editorial Links */}
           <nav
             aria-label="Navegação principal"
-            className="hidden xl:flex items-center gap-6 px-6 py-2 rounded-full border border-[#F4EFE6]/12 bg-[#0F1E1C]/35 backdrop-blur-xs"
+            className="hidden xl:flex items-center gap-4 2xl:gap-6 px-5 py-2 rounded-full border border-[#F4EFE6]/12 bg-[#0F1E1C]/35 backdrop-blur-xs"
           >
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[11.5px] font-medium tracking-[0.14em] text-[#F4EFE6]/86 uppercase transition-colors hover:text-[#DEC292]"
+                className="whitespace-nowrap shrink-0 text-[10.5px] 2xl:text-[11px] font-medium tracking-[0.12em] text-[#F4EFE6]/86 uppercase transition-colors hover:text-[#DEC292]"
               >
                 {link.label}
               </a>
@@ -53,10 +53,10 @@ export function Header() {
           </nav>
 
           {/* Right Refined Architectural CTA */}
-          <div className="hidden xl:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3 shrink-0">
             <a
               href="#triagem"
-              className="text-[11px] font-medium tracking-[0.18em] text-[#DEC292] uppercase hover:text-[#F4EFE6] transition-colors px-2"
+              className="hidden 2xl:inline whitespace-nowrap shrink-0 text-[10.5px] font-medium tracking-[0.16em] text-[#DEC292] uppercase hover:text-[#F4EFE6] transition-colors px-1.5"
             >
               Triagem 30s
             </a>
@@ -64,10 +64,10 @@ export function Header() {
               href={buildWhatsappUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-signature inline-flex items-center gap-2 border border-[#DEC292]/75 bg-[#DEC292]/10 px-5 py-2.5 text-[11px] font-semibold tracking-[0.18em] text-[#F4EFE6] uppercase hover:bg-[#DEC292] hover:text-[#0F1E1C]"
+              className="btn-signature whitespace-nowrap shrink-0 inline-flex items-center gap-2 border border-[#DEC292]/75 bg-[#DEC292]/10 px-4 2xl:px-5 py-2.5 text-[10.5px] font-semibold tracking-[0.16em] text-[#F4EFE6] uppercase hover:bg-[#DEC292] hover:text-[#0F1E1C]"
             >
               <span>Agendar Consulta</span>
-              <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.8} />
+              <ArrowUpRight className="h-3.5 w-3.5 shrink-0" strokeWidth={1.8} />
             </a>
           </div>
 

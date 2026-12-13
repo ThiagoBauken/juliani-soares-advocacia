@@ -43,8 +43,8 @@ export function PracticeAreas({ onSelectArea }: PracticeAreasProps) {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <EditorialHeading
             eyebrow="Áreas de Atuação"
-            primary="Especialidades construídas sobre"
-            secondary="o patrimônio dos clientes."
+            primary="Especialidades construídas"
+            secondary="sobre o patrimônio dos clientes."
             theme="dark"
             align="left"
           />

@@ -1,52 +1,63 @@
-import { ArrowUpRight, Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Clock, FileCheck2, Mail, Phone, ShieldCheck, Video } from 'lucide-react';
 import { SITE_CONFIG, buildWhatsappUrl } from '../data/siteContent';
 import { EditorialHeading } from './EditorialHeading';
+
+const ONLINE_BENEFITS = [
+  {
+    icon: Video,
+    title: 'Reunião por Videoconferência',
+    description:
+      'Conversa reservada diretamente com a Dra. Juliani, no horário mais conveniente para você, sem deslocamentos.',
+  },
+  {
+    icon: FileCheck2,
+    title: 'Envio e Assinatura Digitais',
+    description:
+      'Recebimento seguro de matrículas, contratos e procurações eletrônicas com plena validade jurídica em cartórios.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Atuação Direta nos Cartórios de SC',
+    description:
+      'Condução integral junto aos registros de imóveis, tabelionatos e órgãos públicos de Porto Belo, Costa Esmeralda e região.',
+  },
+];
 
 export function ContactHospitality() {
   return (
     <section
-      id="localizacao"
+      id="contato"
       className="relative bg-[#0F1E1C] py-16 sm:py-24 lg:py-28 text-[#F4EFE6]"
     >
       <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
-        {/* Top Boutique Hospitality Visual Split (Original Architectural Presentation) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-          {/* Left 5 Cols: Boutique Office Lounge Visual + Contact Card */}
+          {/* Left 5 Cols: Editorial Visual + Direct Contact Channels (No physical address/map) */}
           <div className="lg:col-span-5 flex flex-col justify-between border border-[#DEC292]/25 bg-[#152825] overflow-hidden">
-            {/* Nano Banana Boutique Law Office Lounge */}
             <div className="relative aspect-[16/10] w-full overflow-hidden">
               <img
                 src="/images/boutique-office-lounge.jpg"
-                alt="Ambiente privativo e acolhedor de atendimento jurídico boutique"
+                alt="Ambiente sereno e reservado representando o atendimento jurídico digital da Juliani Soares Advocacia"
                 className="h-full w-full object-cover object-center"
               />
               <div
                 className="absolute inset-0"
                 style={{
                   background:
-                    'linear-gradient(180deg, rgba(15,30,28,0.08) 0%, rgba(21,40,37,0.88) 100%)',
+                    'linear-gradient(180deg, rgba(15,30,28,0.08) 0%, rgba(21,40,37,0.90) 100%)',
                 }}
               />
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
                 <span className="text-[10px] font-semibold tracking-[0.26em] text-[#DEC292] uppercase">
-                  Sede em Porto Belo · SC
+                  Atendimento Digital · Porto Belo &amp; Todo o Brasil
                 </span>
                 <p className="mt-1 font-display text-2xl text-[#F4EFE6]">
-                  Atendimento reservado, presencial ou por videoconferência.
+                  Agilidade e sigilo, onde quer que você esteja.
                 </p>
               </div>
             </div>
 
             <div className="p-6 sm:p-8 space-y-5 flex-1 flex flex-col justify-between">
               <div className="space-y-4 text-sm text-[#F4EFE6]/84 font-light">
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-1 h-4 w-4 shrink-0 text-[#DEC292]" strokeWidth={1.6} />
-                  <div>
-                    <p className="font-medium text-[#F4EFE6]">{SITE_CONFIG.addressLine1}</p>
-                    <p className="text-[#F4EFE6]/70">{SITE_CONFIG.addressLine2}</p>
-                  </div>
-                </div>
-
                 <div className="flex items-center gap-3">
                   <Phone className="h-4 w-4 shrink-0 text-[#DEC292]" strokeWidth={1.6} />
                   <a
@@ -85,56 +96,54 @@ export function ContactHospitality() {
                   href={buildWhatsappUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-signature flex-1 inline-flex min-h-[48px] items-center justify-center gap-2 bg-[#DEC292] px-5 py-3 text-[11px] font-semibold tracking-[0.18em] text-[#0F1E1C] uppercase hover:bg-[#F4EFE6]"
+                  className="btn-signature flex-1 inline-flex min-h-[50px] items-center justify-center gap-2 bg-[#DEC292] px-5 py-3 text-[11px] font-semibold tracking-[0.18em] text-[#0F1E1C] uppercase hover:bg-[#F4EFE6]"
                 >
-                  <span>Agendar Consulta</span>
+                  <span>Agendar Consulta Online</span>
                   <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
                 </a>
                 <a
-                  href={SITE_CONFIG.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-signature inline-flex min-h-[48px] items-center justify-center gap-2 border border-[#F4EFE6]/35 px-5 py-3 text-[11px] font-medium tracking-[0.18em] text-[#F4EFE6] uppercase hover:border-[#DEC292] hover:text-[#DEC292]"
+                  href={SITE_CONFIG.phoneHref}
+                  className="btn-signature inline-flex min-h-[50px] items-center justify-center gap-2 border border-[#F4EFE6]/35 px-5 py-3 text-[11px] font-medium tracking-[0.18em] text-[#F4EFE6] uppercase hover:border-[#DEC292] hover:text-[#DEC292]"
                 >
-                  <span>Como Chegar</span>
+                  <span>Ligar Agora</span>
                 </a>
               </div>
             </div>
           </div>
 
-          {/* Right 7 Cols: Editorial Heading + Interactive Google Map */}
-          <div className="lg:col-span-7 flex flex-col justify-between gap-7">
+          {/* Right 7 Cols: How 100% Digital Service Works with SC Registries */}
+          <div className="lg:col-span-7 flex flex-col justify-between gap-8">
             <EditorialHeading
-              eyebrow="Localização & Contato"
-              primary="Atendimento presencial no"
-              secondary="Centro de Porto Belo."
-              subtitle="Localizado estrategicamente próximo aos cartórios e órgãos municipais de Porto Belo, com fácil acesso para clientes de Itapema, Bombinhas, Tijucas e toda a região."
+              eyebrow="Contato & Atendimento Digital"
+              primary="Consultoria jurídica ágil,"
+              secondary="100% online e sem burocracia."
+              subtitle="Atendemos proprietários, compradores, investidores e famílias com imóveis em Porto Belo, Bombinhas, Itapema e todo o Litoral Catarinense — mesmo que você resida em outra cidade ou no exterior."
               theme="dark"
               align="left"
             />
 
-            <div className="flex-1 flex flex-col border border-[#DEC292]/30 bg-[#152825] p-2.5 shadow-[0_24px_60px_rgba(0,0,0,0.42)]">
-              <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] w-full overflow-hidden bg-[#1D3531]">
-                <iframe
-                  title="Mapa do escritório Juliani Soares Advocacia em Porto Belo/SC"
-                  src={SITE_CONFIG.googleMapsEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="absolute inset-0 h-full w-full border-0"
-                  allowFullScreen
-                />
-              </div>
-              <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 px-2 py-1 text-[11px] text-[#F4EFE6]/70">
-                <span>R. José Guerreiro Filho, 264 — Sala 04 · Centro, Porto Belo/SC</span>
-                <a
-                  href={SITE_CONFIG.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#DEC292] font-medium hover:underline underline-offset-4"
-                >
-                  Abrir rota no Google Maps →
-                </a>
-              </div>
+            <div className="grid grid-cols-1 gap-4">
+              {ONLINE_BENEFITS.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <div
+                    key={item.title}
+                    className="flex items-start gap-4 border border-[#DEC292]/22 bg-[#152825]/85 p-5 sm:p-6"
+                  >
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center border border-[#DEC292]/40 bg-[#0F1E1C] text-[#DEC292]">
+                      <Icon className="h-5 w-5" strokeWidth={1.5} />
+                    </span>
+                    <div>
+                      <h3 className="font-display text-xl sm:text-2xl font-normal text-[#F4EFE6]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 text-sm leading-[1.72] text-[#F4EFE6]/74 font-light">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>

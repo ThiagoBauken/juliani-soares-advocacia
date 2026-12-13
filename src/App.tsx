@@ -22,16 +22,16 @@ export default function App() {
   const [privacyOpen, setPrivacyOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#F5F1EA] text-[#14202C]">
+    <div className="min-h-screen bg-[#F4EFE6] text-[#111D1B]">
       <Header />
 
       <main>
         <Hero />
-        <TestimonialsBand />
+        <AboutFounder />
         <PracticeAreas onSelectArea={setSelectedArea} />
         <CaseTriage />
-        <AboutFounder />
         <ProcessMethod />
+        <TestimonialsBand />
         <LegalContent onSelectArticle={setSelectedArticle} />
         <ContactHospitality />
         <FaqSection />

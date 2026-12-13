@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { INSTITUTIONAL_PILLARS, buildWhatsappUrl } from '../data/siteContent';
@@ -15,133 +16,168 @@ const CITIES_SERVED = [
 ];
 
 export function AboutFounder() {
+  const [activePillar, setActivePillar] = useState(0);
+
   return (
     <section
       id="escritorio"
-      className="relative bg-[#F5F1EA] py-16 sm:py-24 lg:py-28 border-b border-[#0B1926]/10"
+      className="relative bg-[#F4EFE6] py-16 sm:py-24 lg:py-32 border-b border-[#0F1E1C]/10"
     >
-      <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Left Column: Architectural Photography + Regional Coverage Plate (No duplicate portrait!) */}
+      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          {/* Left Column: Editorial Coastal Villa Photography (Nano Banana) + Floating Quote Plate */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.7 }}
+            transition={{ duration: 0.75 }}
             className="lg:col-span-5"
           >
-            <div className="relative border border-[#0B1926]/14 bg-[#FCFBF8] p-2.5 sm:p-3 shadow-[0_20px_50px_rgba(11,25,38,0.08)]">
-              <div className="relative aspect-[16/11] lg:aspect-[4/4.6] w-full overflow-hidden bg-[#0B1926]">
-                <img
-                  src="/images/institutional-architecture.jpg"
-                  alt="Arquitetura institucional sólida representando a segurança jurídica da Juliani Soares Advocacia"
-                  className="h-full w-full object-cover object-center"
-                />
-                <div
-                  className="absolute inset-0"
-                  style={{
-                    background:
-                      'linear-gradient(180deg, rgba(11,25,38,0.12) 0%, rgba(11,25,38,0.45) 55%, rgba(11,25,38,0.92) 100%)',
-                  }}
-                />
+            <div className="relative">
+              {/* Architectural Frame */}
+              <div className="border border-[#0F1E1C]/12 bg-[#FBF9F5] p-2.5 sm:p-3.5 shadow-[0_24px_60px_rgba(15,30,28,0.09)]">
+                <div className="relative aspect-[4/4.6] sm:aspect-[4/4.8] w-full overflow-hidden bg-[#162B28]">
+                  <img
+                    src="/images/coastal-villa-architecture.jpg"
+                    alt="Residência contemporânea no Litoral Catarinense representando o patrimônio imobiliário protegido pelo escritório"
+                    className="h-full w-full object-cover object-center"
+                  />
+                  <div
+                    className="absolute inset-0"
+                    style={{
+                      background:
+                        'linear-gradient(180deg, rgba(15,30,28,0.06) 0%, rgba(15,30,28,0.22) 55%, rgba(15,30,28,0.88) 100%)',
+                    }}
+                  />
 
-                {/* Regional Presence Overlay */}
-                <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 text-[#F5F1EA]">
-                  <div className="inline-flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.22em] text-[#E4CFA3] uppercase">
-                    <MapPin className="h-3.5 w-3.5" strokeWidth={1.6} />
-                    <span>Atuação Regional &amp; Digital</span>
+                  <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 text-[#F4EFE6]">
+                    <p className="font-display text-xl sm:text-2xl italic leading-snug text-[#F4EFE6]">
+                      “Quem não registra não é dono — transformamos pendências documentais em
+                      patrimônio líquido e seguro.”
+                    </p>
+                    <p className="mt-2.5 text-[10px] font-semibold tracking-[0.24em] text-[#DEC292] uppercase">
+                      Atuação na Costa Esmeralda · SC
+                    </p>
                   </div>
-                  <p className="mt-2 font-display text-xl sm:text-2xl leading-snug">
-                    Vivência prática nos cartórios e prefeituras da Costa Esmeralda e Vale do
-                    Itajaí.
-                  </p>
                 </div>
-              </div>
 
-              {/* Cities Served Strip */}
-              <div className="mt-3 flex flex-wrap gap-1.5 p-1">
-                {CITIES_SERVED.map((city) => (
-                  <span
-                    key={city}
-                    className="border border-[#0B1926]/12 bg-[#F5F1EA] px-2.5 py-1 text-[10.5px] font-medium text-[#2A3948]"
-                  >
-                    {city}
-                  </span>
-                ))}
+                {/* Regional Coverage Chips */}
+                <div className="mt-3 pt-2 px-1">
+                  <div className="flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.2em] text-[#8A693A] uppercase mb-2">
+                    <MapPin className="h-3.5 w-3.5" strokeWidth={1.6} />
+                    <span>Cobertura Presencial &amp; Digital</span>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {CITIES_SERVED.map((city) => (
+                      <span
+                        key={city}
+                        className="border border-[#0F1E1C]/12 bg-[#F4EFE6] px-2.5 py-1 text-[10.5px] font-medium text-[#203330]"
+                      >
+                        {city}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
             </div>
           </motion.div>
 
-          {/* Right Column: Narrative Bio (Preserving Juliani's exact authentic copy) */}
+          {/* Right Column: Narrative Bio + Interactive Manifesto (Missão / Visão / Valores) */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.7, delay: 0.08 }}
+            transition={{ duration: 0.75, delay: 0.1 }}
             className="lg:col-span-7"
           >
             <EditorialHeading
-              eyebrow="O Escritório"
-              primary="Rigor técnico, agilidade documental e"
-              secondary="profundo conhecimento regional."
+              eyebrow="O Escritório & A Titular"
+              primary="Rigor documental e atuação"
+              secondary="pessoal sobre cada caso."
               align="left"
               theme="light"
             />
 
-            <div className="mt-6 h-px w-16 bg-[#C8A96E]" />
+            <div className="mt-6 h-px w-16 bg-[#B8925A]" />
 
-            <div className="mt-6 space-y-4 text-[14.5px] sm:text-[15.5px] leading-[1.82] text-[#32404E] font-light">
+            <div className="mt-6 space-y-4 text-[14.5px] sm:text-[15.5px] leading-[1.82] text-[#354441] font-light">
               <p>
-                À frente do escritório, a{' '}
-                <strong className="font-semibold text-[#0B1926]">Dra. Juliani Soares</strong>{' '}
-                conduz pessoalmente cada caso, unindo técnica jurídica apurada à vivência prática
-                nos cartórios e órgãos públicos do{' '}
-                <strong className="font-semibold text-[#0B1926]">Litoral Catarinense</strong>. O
-                trabalho nasce de um propósito simples: destravar burocracias que impedem famílias
-                e investidores de usufruírem plenamente do seu patrimônio.
+                À frente da{' '}
+                <strong className="font-semibold text-[#0F1E1C]">Juliani Soares Advocacia</strong>,
+                a Dra. Juliani conduz pessoalmente cada estratégia, unindo técnica jurídica apurada
+                à vivência diária nos Tabelionatos, Cartórios de Registro de Imóveis e órgãos
+                públicos de{' '}
+                <strong className="font-semibold text-[#0F1E1C]">
+                  Porto Belo e do Litoral Catarinense
+                </strong>
+                .
               </p>
               <p>
-                De uma matrícula irregular, construção sem habite-se ou contrato de gaveta antigo a
-                um inventário sensível, cada demanda recebe diagnóstico claro, prazos honestos e
-                comunicação direta — para que o cliente saiba exatamente onde está e para onde vai
-                o seu processo.
+                Nosso propósito é objetivo: destravar matrículas irregulares, contratos de gaveta,
+                obras sem habite-se, cobranças tributárias indevidas e inventários complexos —
+                entregando clareza de prazos, economia legal e tranquilidade patrimonial para
+                famílias e investidores.
               </p>
             </div>
 
-            <div className="mt-7">
+            {/* Interactive Institutional Pillars (PWA-level institutional gravitas in an original interactive pattern) */}
+            <div className="mt-9 border border-[#0F1E1C]/14 bg-[#FBF9F5]">
+              <div className="grid grid-cols-3 border-b border-[#0F1E1C]/12">
+                {INSTITUTIONAL_PILLARS.map((pillar, idx) => {
+                  const active = activePillar === idx;
+                  return (
+                    <button
+                      key={pillar.title}
+                      type="button"
+                      onClick={() => setActivePillar(idx)}
+                      className={`btn-signature min-h-[48px] px-3 py-3 text-center text-[11px] font-semibold tracking-[0.2em] uppercase cursor-pointer border-r last:border-r-0 border-[#0F1E1C]/12 ${
+                        active
+                          ? 'bg-[#0F1E1C] text-[#DEC292]'
+                          : 'bg-[#EAE2D4]/55 text-[#525E5B] hover:text-[#0F1E1C]'
+                      }`}
+                    >
+                      {pillar.title}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="p-5 sm:p-6">
+                <div className="flex items-baseline gap-3">
+                  <span className="font-display text-2xl italic text-[#8A693A]">
+                    {INSTITUTIONAL_PILLARS[activePillar].number}
+                  </span>
+                  <h3 className="font-display text-2xl text-[#0F1E1C]">
+                    Nossa {INSTITUTIONAL_PILLARS[activePillar].title}
+                  </h3>
+                </div>
+                <p className="mt-2.5 text-sm leading-[1.78] text-[#455350] font-light">
+                  {INSTITUTIONAL_PILLARS[activePillar].text}
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center gap-5">
               <a
                 href={buildWhatsappUrl(
-                  'Olá, Dra. Juliani! Li sobre a atuação do escritório em Porto Belo e gostaria de conversar sobre o meu caso.'
+                  'Olá, Dra. Juliani! Li sobre o trabalho do escritório em Porto Belo e gostaria de agendar uma conversa.'
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-editorial inline-flex min-h-[48px] items-center gap-2.5 bg-[#0B1926] px-7 py-3.5 text-[11.5px] font-semibold tracking-[0.18em] text-[#E4CFA3] uppercase hover:bg-[#162F47]"
+                className="btn-signature inline-flex min-h-[50px] items-center gap-2.5 bg-[#0F1E1C] px-7 py-3.5 text-[11.5px] font-semibold tracking-[0.18em] text-[#DEC292] uppercase hover:bg-[#1E3A36]"
               >
                 <span>Conversar com a Dra. Juliani</span>
-                <ArrowUpRight className="h-4 w-4" strokeWidth={1.7} />
+                <ArrowUpRight className="h-4 w-4" strokeWidth={1.75} />
+              </a>
+
+              <a
+                href="#especialidades"
+                className="text-xs font-semibold tracking-[0.18em] text-[#8A693A] uppercase underline-offset-8 hover:underline"
+              >
+                Explorar especialidades →
               </a>
             </div>
           </motion.div>
-        </div>
-
-        {/* Integrated Institutional Pillars (Missão · Visão · Valores — clean, original coastal execution) */}
-        <div className="mt-14 sm:mt-18 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 border-t border-[#0B1926]/14 pt-10 sm:pt-12">
-          {INSTITUTIONAL_PILLARS.map((pillar) => (
-            <div
-              key={pillar.title}
-              className="border-l-2 border-[#C8A96E] bg-[#FCFBF8] p-6 shadow-[0_6px_22px_rgba(11,25,38,0.03)]"
-            >
-              <span className="font-display text-xs font-semibold tracking-[0.24em] text-[#8E6E3A] uppercase">
-                {pillar.number} · Princípio
-              </span>
-              <h3 className="mt-1.5 font-display text-2xl font-medium text-[#0B1926]">
-                {pillar.title}
-              </h3>
-              <p className="mt-2.5 text-[13.5px] leading-[1.72] text-[#52606E] font-light">
-                {pillar.text}
-              </p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

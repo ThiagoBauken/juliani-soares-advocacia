@@ -36,30 +36,30 @@ export function CaseTriage() {
   return (
     <section
       id="triagem"
-      className="relative bg-[#F5F1EA] py-16 sm:py-22 lg:py-28 border-b border-[#0B1926]/10"
+      className="relative bg-[#F4EFE6] travertine-grid py-16 sm:py-24 lg:py-28 border-b border-[#0F1E1C]/10"
     >
-      <div className="mx-auto max-w-[1220px] px-4 sm:px-6 lg:px-10">
-        <div className="border border-[#0B1926]/14 bg-[#FCFBF8] shadow-[0_20px_50px_rgba(11,25,38,0.06)]">
+      <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-10">
+        <div className="border border-[#0F1E1C]/14 bg-[#FBF9F5] shadow-[0_24px_60px_rgba(15,30,28,0.08)]">
           <div className="grid grid-cols-1 lg:grid-cols-12">
             {/* Left Interactive Selection Column */}
             <div className="lg:col-span-7 p-6 sm:p-9 lg:p-11">
               <EditorialHeading
-                eyebrow="Triagem Guiada · 30 Segundos"
+                eyebrow="Diagnóstico Inicial · 30 Segundos"
                 primary="Identifique o caminho jurídico"
                 secondary="para o seu imóvel."
                 align="left"
                 theme="light"
               />
 
-              <p className="mt-3 text-sm text-[#52606E] font-light leading-relaxed">
-                Selecione abaixo o cenário mais próximo do seu caso. Geramos automaticamente um
-                resumo organizado para agilizar seu primeiro atendimento com a Dra. Juliani.
+              <p className="mt-3 text-sm text-[#525E5B] font-light leading-relaxed">
+                Em três toques, organizamos o resumo da sua demanda para agilizar o primeiro
+                atendimento sigiloso com a Dra. Juliani pelo WhatsApp.
               </p>
 
               {/* Step 1 */}
               <div className="mt-7">
-                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0B1926] uppercase">
-                  1. Qual é a sua principal necessidade?
+                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0F1E1C] uppercase">
+                  1. Qual é a sua situação hoje?
                 </p>
                 <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {SITUATIONS.map((item) => {
@@ -69,17 +69,17 @@ export function CaseTriage() {
                         key={item.id}
                         type="button"
                         onClick={() => setSituation(item.label)}
-                        className={`btn-editorial min-h-[46px] px-3.5 py-2.5 text-left text-xs leading-snug border cursor-pointer flex items-center gap-2 ${
+                        className={`btn-signature min-h-[46px] px-3.5 py-2.5 text-left text-xs leading-snug border cursor-pointer flex items-center gap-2 ${
                           active
-                            ? 'border-[#0B1926] bg-[#0B1926] text-[#F5F1EA] font-medium'
-                            : 'border-[#0B1926]/16 bg-[#F5F1EA]/70 text-[#243240] hover:border-[#C8A96E]'
+                            ? 'border-[#0F1E1C] bg-[#0F1E1C] text-[#F4EFE6] font-medium'
+                            : 'border-[#0F1E1C]/16 bg-[#F4EFE6]/70 text-[#203330] hover:border-[#B8925A]'
                         }`}
                       >
                         <CheckCircle2
                           className={`h-3.5 w-3.5 shrink-0 ${
-                            active ? 'text-[#E4CFA3]' : 'text-[#8E6E3A]/50'
+                            active ? 'text-[#DEC292]' : 'text-[#8A693A]/55'
                           }`}
-                          strokeWidth={1.8}
+                          strokeWidth={1.85}
                         />
                         <span>{item.label}</span>
                       </button>
@@ -90,8 +90,8 @@ export function CaseTriage() {
 
               {/* Step 2 */}
               <div className="mt-6">
-                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0B1926] uppercase">
-                  2. Onde está o imóvel ou preferência de atendimento?
+                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0F1E1C] uppercase">
+                  2. Onde fica o imóvel ou formato preferido?
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {LOCATIONS.map((loc) => {
@@ -101,10 +101,10 @@ export function CaseTriage() {
                         key={loc}
                         type="button"
                         onClick={() => setLocation(loc)}
-                        className={`btn-editorial min-h-[40px] px-3.5 py-2 text-xs border cursor-pointer ${
+                        className={`btn-signature min-h-[42px] px-3.5 py-2 text-xs border cursor-pointer ${
                           active
-                            ? 'border-[#8E6E3A] bg-[#8E6E3A] text-white font-medium'
-                            : 'border-[#0B1926]/16 bg-white text-[#344352] hover:border-[#C8A96E]'
+                            ? 'border-[#8A693A] bg-[#8A693A] text-white font-medium'
+                            : 'border-[#0F1E1C]/16 bg-white text-[#2E3E3B] hover:border-[#B8925A]'
                         }`}
                       >
                         {loc}
@@ -116,8 +116,8 @@ export function CaseTriage() {
 
               {/* Step 3 */}
               <div className="mt-6">
-                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0B1926] uppercase">
-                  3. Qual documentação você já possui?
+                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#0F1E1C] uppercase">
+                  3. Quais documentos você já tem em mãos?
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {DOC_STATUS.map((doc) => {
@@ -127,10 +127,10 @@ export function CaseTriage() {
                         key={doc}
                         type="button"
                         onClick={() => setDocStatus(doc)}
-                        className={`btn-editorial min-h-[40px] px-3.5 py-2 text-xs border cursor-pointer ${
+                        className={`btn-signature min-h-[42px] px-3.5 py-2 text-xs border cursor-pointer ${
                           active
-                            ? 'border-[#0B1926] bg-[#0B1926] text-[#E4CFA3] font-medium'
-                            : 'border-[#0B1926]/16 bg-white text-[#344352] hover:border-[#C8A96E]'
+                            ? 'border-[#0F1E1C] bg-[#0F1E1C] text-[#DEC292] font-medium'
+                            : 'border-[#0F1E1C]/16 bg-white text-[#2E3E3B] hover:border-[#B8925A]'
                         }`}
                       >
                         {doc}
@@ -141,39 +141,39 @@ export function CaseTriage() {
               </div>
             </div>
 
-            {/* Right Dark Summary & Instant WhatsApp Dispatch */}
-            <div className="lg:col-span-5 flex flex-col justify-between bg-[#0B1926] p-6 sm:p-9 lg:p-10 text-[#F5F1EA]">
+            {/* Right Emerald-Obsidian Summary & Dispatch */}
+            <div className="lg:col-span-5 flex flex-col justify-between bg-[#0F1E1C] p-6 sm:p-9 lg:p-10 text-[#F4EFE6]">
               <div>
-                <div className="inline-flex items-center gap-2 text-[10.5px] font-semibold tracking-[0.24em] text-[#C8A96E] uppercase">
+                <div className="inline-flex items-center gap-2 text-[10.5px] font-semibold tracking-[0.24em] text-[#DEC292] uppercase">
                   <FileSearch className="h-4 w-4" strokeWidth={1.6} />
-                  <span>Resumo para Análise Inicial</span>
+                  <span>Resumo para Triagem Inicial</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-2xl sm:text-3xl font-normal text-[#F5F1EA] leading-snug">
+                <h3 className="mt-4 font-display text-2xl sm:text-3xl font-normal text-[#F4EFE6] leading-snug">
                   Pronto para enviar direto para a{' '}
-                  <span className="italic text-[#E4CFA3]">Dra. Juliani</span>
+                  <span className="italic text-[#DEC292]">Dra. Juliani</span>
                 </h3>
 
-                <div className="mt-6 border border-[#C8A96E]/30 bg-[#12263A]/70 p-4 sm:p-5 space-y-3 text-xs leading-relaxed">
+                <div className="mt-6 border border-[#DEC292]/28 bg-[#162B28]/75 p-4 sm:p-5 space-y-3 text-xs leading-relaxed">
                   <div>
-                    <span className="block text-[10px] tracking-[0.2em] text-[#C8A96E] uppercase">
+                    <span className="block text-[10px] tracking-[0.2em] text-[#DEC292] uppercase">
                       Situação selecionada
                     </span>
-                    <p className="mt-0.5 text-[#F5F1EA] font-medium">{situation}</p>
+                    <p className="mt-0.5 text-[#F4EFE6] font-medium">{situation}</p>
                   </div>
-                  <div className="h-px bg-[#F5F1EA]/10" />
+                  <div className="h-px bg-[#F4EFE6]/10" />
                   <div>
-                    <span className="block text-[10px] tracking-[0.2em] text-[#C8A96E] uppercase">
+                    <span className="block text-[10px] tracking-[0.2em] text-[#DEC292] uppercase">
                       Localidade / Formato
                     </span>
-                    <p className="mt-0.5 text-[#F5F1EA] font-medium">{location}</p>
+                    <p className="mt-0.5 text-[#F4EFE6] font-medium">{location}</p>
                   </div>
-                  <div className="h-px bg-[#F5F1EA]/10" />
+                  <div className="h-px bg-[#F4EFE6]/10" />
                   <div>
-                    <span className="block text-[10px] tracking-[0.2em] text-[#C8A96E] uppercase">
+                    <span className="block text-[10px] tracking-[0.2em] text-[#DEC292] uppercase">
                       Documentação atual
                     </span>
-                    <p className="mt-0.5 text-[#F5F1EA] font-medium">{docStatus}</p>
+                    <p className="mt-0.5 text-[#F4EFE6] font-medium">{docStatus}</p>
                   </div>
                 </div>
               </div>
@@ -183,17 +183,16 @@ export function CaseTriage() {
                   href={buildWhatsappUrl(generatedMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-editorial flex min-h-[52px] w-full items-center justify-center gap-2.5 bg-[#C8A96E] px-5 py-3.5 text-xs font-semibold tracking-[0.16em] text-[#0B1926] uppercase hover:bg-[#E4CFA3]"
+                  className="btn-signature flex min-h-[52px] w-full items-center justify-center gap-2.5 bg-[#DEC292] px-5 py-3.5 text-xs font-semibold tracking-[0.16em] text-[#0F1E1C] uppercase hover:bg-[#F4EFE6]"
                 >
                   <span>Enviar Triagem pelo WhatsApp</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.85} />
                 </a>
 
-                <div className="flex items-start gap-2 text-[11px] text-[#F5F1EA]/68 font-light leading-relaxed">
-                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A96E]" strokeWidth={1.5} />
+                <div className="flex items-start gap-2 text-[11px] text-[#F4EFE6]/68 font-light leading-relaxed">
+                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#DEC292]" strokeWidth={1.5} />
                   <span>
-                    Atendimento sigiloso protegido pelo Estatuto da OAB e pela LGPD. Não há
-                    compromisso de contratação nesta triagem inicial.
+                    Atendimento confidencial nos termos do Estatuto da OAB e da LGPD.
                   </span>
                 </div>
               </div>

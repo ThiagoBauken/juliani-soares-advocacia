@@ -14,7 +14,7 @@ export function EditorialHeading({
   secondary,
   subtitle,
   theme = 'light',
-  align = 'center',
+  align = 'left',
   className = '',
 }: EditorialHeadingProps) {
   const isDark = theme === 'dark';
@@ -25,26 +25,20 @@ export function EditorialHeading({
       className={`${isCentered ? 'text-center mx-auto max-w-3xl' : 'text-left max-w-2xl'} ${className}`}
     >
       <div
-        className={`inline-flex items-center gap-2.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.24em] uppercase ${
-          isDark ? 'text-[#C8A96E]' : 'text-[#8E6E3A]'
+        className={`inline-flex items-center gap-2.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.26em] uppercase ${
+          isDark ? 'text-[#DEC292]' : 'text-[#8A693A]'
         }`}
       >
         <span
-          className={`h-px w-6 sm:w-8 ${isDark ? 'bg-[#C8A96E]/65' : 'bg-[#8E6E3A]/55'}`}
+          className={`h-1.5 w-1.5 rotate-45 ${isDark ? 'bg-[#DEC292]' : 'bg-[#B8925A]'}`}
           aria-hidden="true"
         />
         <span>{eyebrow}</span>
-        {isCentered && (
-          <span
-            className={`h-px w-6 sm:w-8 ${isDark ? 'bg-[#C8A96E]/65' : 'bg-[#8E6E3A]/55'}`}
-            aria-hidden="true"
-          />
-        )}
       </div>
 
       <h2
-        className={`mt-3.5 font-display text-[2rem] sm:text-4xl lg:text-[3.1rem] font-normal leading-[1.1] tracking-[-0.015em] ${
-          isDark ? 'text-[#F5F1EA]' : 'text-[#0B1926]'
+        className={`mt-3.5 font-display text-[2.1rem] sm:text-4xl lg:text-[3.35rem] font-normal leading-[1.06] tracking-[-0.015em] ${
+          isDark ? 'text-[#F4EFE6]' : 'text-[#0F1E1C]'
         }`}
       >
         <span>{primary}</span>
@@ -53,7 +47,7 @@ export function EditorialHeading({
             {' '}
             <span
               className={`italic font-normal ${
-                isDark ? 'text-[#DFC48E]' : 'text-[#8E6E3A]'
+                isDark ? 'text-[#DEC292]' : 'text-[#8A693A]'
               }`}
             >
               {secondary}
@@ -64,9 +58,9 @@ export function EditorialHeading({
 
       {subtitle && (
         <p
-          className={`mt-4 text-sm sm:text-[15px] leading-relaxed font-light ${
+          className={`mt-4 text-sm sm:text-[15px] leading-[1.78] font-light ${
             isCentered ? 'mx-auto max-w-2xl' : 'max-w-xl'
-          } ${isDark ? 'text-[#F5F1EA]/76' : 'text-[#52606E]'}`}
+          } ${isDark ? 'text-[#F4EFE6]/76' : 'text-[#525E5B]'}`}
         >
           {subtitle}
         </p>

@@ -11,62 +11,62 @@ export function LegalContent({ onSelectArticle }: LegalContentProps) {
   return (
     <section
       id="conteudo"
-      className="relative bg-white py-16 sm:py-24 lg:py-28 border-b border-[#0B1926]/10"
+      className="relative bg-[#EAE2D4] py-16 sm:py-24 lg:py-28 border-b border-[#0F1E1C]/10"
     >
-      <div className="mx-auto max-w-[1220px] px-4 sm:px-6 lg:px-10">
+      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
         <EditorialHeading
           eyebrow="Publicações & Notas Técnicas"
-          primary="Conteúdo jurídico"
-          secondary="para decisões seguras."
-          subtitle="Orientações informativas sobre usucapião em cartório, impostos imobiliários e regularização de imóveis em Santa Catarina, conforme o Provimento nº 205/2021 da OAB."
+          primary="Conteúdo jurídico para"
+          secondary="decisões patrimoniais seguras."
+          subtitle="Artigos informativos sobre usucapião em cartório, impostos imobiliários e regularização de imóveis no Litoral Catarinense, conforme o Provimento nº 205/2021 da OAB."
           theme="light"
           align="center"
         />
 
-        {/* Editorial Monograph List */}
-        <div className="mt-10 sm:mt-14 divide-y divide-[#0B1926]/12 border-y border-[#0B1926]/12">
+        {/* Editorial 3-Column Journal Grid (Distinct from PWA's plain list!) */}
+        <div className="mt-10 sm:mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {LEGAL_ARTICLES.map((article, idx) => (
             <motion.article
               key={article.id}
-              initial={{ opacity: 0, y: 10 }}
+              initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.12 }}
-              transition={{ duration: 0.5, delay: idx * 0.06 }}
-              className="group py-7 sm:py-9 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-start"
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.55, delay: idx * 0.08 }}
+              className="group flex flex-col justify-between border border-[#0F1E1C]/12 bg-[#FBF9F5] p-6 sm:p-8 shadow-[0_12px_34px_rgba(15,30,28,0.05)] transition-colors hover:border-[#B8925A]"
             >
-              <div className="lg:col-span-3 flex flex-wrap lg:flex-col items-center lg:items-start gap-x-3 gap-y-1">
-                <p className="text-[10.5px] font-semibold tracking-[0.2em] text-[#8E6E3A] uppercase">
-                  {article.category}
-                </p>
-                <p className="text-xs text-[#52606E]">
-                  {article.date} · {article.readTime}
-                </p>
-                <p className="hidden lg:block text-xs text-[#52606E]/80">Por {article.author}</p>
-              </div>
+              <div>
+                <div className="flex items-center justify-between gap-2 border-b border-[#0F1E1C]/10 pb-3.5 text-[10.5px] font-semibold tracking-[0.2em] uppercase">
+                  <span className="text-[#8A693A]">{article.category}</span>
+                  <span className="text-[#525E5B]/80 font-normal">{article.readTime}</span>
+                </div>
 
-              <div className="lg:col-span-6">
+                <p className="mt-4 text-xs text-[#525E5B]">
+                  {article.date} · Por {article.author}
+                </p>
+
                 <button
                   type="button"
                   onClick={() => onSelectArticle(article)}
-                  className="text-left cursor-pointer focus:outline-none"
+                  className="mt-2.5 text-left cursor-pointer focus:outline-none"
                 >
-                  <h3 className="font-display text-[1.45rem] sm:text-[1.75rem] font-medium leading-[1.2] text-[#0B1926] transition-colors group-hover:text-[#8E6E3A]">
+                  <h3 className="font-display text-[1.5rem] sm:text-[1.65rem] font-medium leading-[1.2] text-[#0F1E1C] transition-colors group-hover:text-[#8A693A]">
                     {article.title}
                   </h3>
                 </button>
-                <p className="mt-2.5 text-sm leading-[1.75] text-[#52606E] font-light">
+
+                <p className="mt-3.5 text-sm leading-[1.75] text-[#525E5B] font-light">
                   {article.excerpt}
                 </p>
               </div>
 
-              <div className="lg:col-span-3 flex lg:justify-end pt-1">
+              <div className="mt-7 pt-4 border-t border-[#0F1E1C]/10">
                 <button
                   type="button"
                   onClick={() => onSelectArticle(article)}
-                  className="btn-editorial inline-flex min-h-[44px] items-center gap-2 border border-[#0B1926]/25 px-5 py-2.5 text-[11px] font-semibold tracking-[0.18em] text-[#0B1926] uppercase hover:border-[#0B1926] hover:bg-[#0B1926] hover:text-[#E4CFA3] cursor-pointer"
+                  className="btn-signature inline-flex min-h-[42px] items-center gap-2 text-[11px] font-semibold tracking-[0.2em] text-[#0F1E1C] uppercase group-hover:text-[#8A693A] cursor-pointer"
                 >
-                  <BookOpen className="h-3.5 w-3.5" strokeWidth={1.6} />
-                  <span>Ler Nota</span>
+                  <BookOpen className="h-3.5 w-3.5 text-[#8A693A]" strokeWidth={1.7} />
+                  <span>Ler nota completa</span>
                   <ArrowRight
                     className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"
                     strokeWidth={1.7}

@@ -1,6 +1,6 @@
 # Juliani Soares Advocacia
 
-Site institucional de alto padrão e alta conversão para a **Juliani Soares Advocacia** — escritório especializado em Direito Imobiliário, Regularização de Imóveis, Usucapião, Tributos Imobiliários, Planejamento Patrimonial, Inventário e Direito de Família em **Porto Belo/SC e Litoral Catarinense**.
+Site institucional de alto padrão e alta conversão para a **Juliani Soares Advocacia** — escritório boutique especializado em Direito Imobiliário, Regularização de Imóveis, Usucapião, Tributos Imobiliários, Planejamento Patrimonial, Inventário e Direito de Família em **Porto Belo/SC e Costa Esmeralda**.
 
 ## Stack
 
@@ -9,18 +9,14 @@ Site institucional de alto padrão e alta conversão para a **Juliani Soares Adv
 - **Tailwind CSS v4**
 - **Framer Motion** + **Lucide React**
 
-## Principais Diferenciais
+## Identidade & Diferenciais
 
-- **Identidade Própria Costeira (Porto Belo / Costa Esmeralda):** paleta azul-marinho profundo (`#0B1926`), champanhe dourado (`#C8A96E`) e pedra/creme quente (`#F5F1EA`), unindo a presença pessoal da Dra. Juliani já no Hero ao rigor editorial institucional.
-- **Otimização Mobile-First:** retrato enquadrado na primeira dobra em celulares, carrossel horizontal de avaliações com *snap*, abas roláveis de especialidades, modais em formato *bottom sheet* e botão flutuante verde oficial do WhatsApp (`#25D366`) no canto inferior direito.
-- **Triagem Guiada em 30 Segundos (`CaseTriage.tsx`):** permite ao cliente selecionar sua situação imobiliária, cidade e documentação atual para abrir o WhatsApp com o resumo pronto.
-- **Dossiês Detalhados por Especialidade (`PracticeModal.tsx`) e Notas Técnicas (`ArticleModal.tsx`):** aprofundamento real sobre usucapião extrajudicial, regularização, ITBI/ITCMD e inventário em cartório.
-- **Conformidade OAB & LGPD:** conteúdo informativo sob o Provimento nº 205/2021 da OAB e modal completo de Política de Privacidade & LGPD (`PrivacyModal.tsx`).
-
-## Estrutura do Projeto
-
-- `src/data/siteContent.ts` — Ponto único de configuração (OAB/SC, telefone, WhatsApp, e-mail, endereço, horários, áreas de atuação, notas jurídicas, avaliações e FAQ).
-- `src/components/` — Componentes modulares (`Header`, `Hero`, `TestimonialsBand`, `PracticeAreas`, `CaseTriage`, `AboutFounder`, `ProcessMethod`, `LegalContent`, `ContactHospitality`, `FaqSection`, `Footer`, `FloatingConcierge` e modais).
+- **Paleta Autoral Costa Esmeralda:** Verde-Esmeralda Obsidiana (`#0F1E1C`), Pedra Travertino (`#F4EFE6`) e Bronze Champanhe (`#B8925A` / `#DEC292`), combinada a fotografias editoriais autorais da costa catarinense, arquitetura litorânea contemporânea, detalhamento topográfico e lounge boutique de atendimento.
+- **Hero Cinematográfico com Presença Titular:** Abertura panorâmica da baía de Porto Belo ao entardecer integrada ao retrato editorial da Dra. Juliani Soares e barra de autoridade (5.0 ★ Google, Cartórios de SC, Costa Esmeralda).
+- **Especialidades em Painel Interativo Dividido:** Índice romano interativo com dossiê vivo ao lado no desktop e *bottom sheets* nativos no mobile, com situações solucionadas e CTA direto por assunto.
+- **Triagem Guiada em 30 Segundos (`CaseTriage.tsx`):** Seleciona situação, localidade e documentação atual para abrir o WhatsApp já preenchido com o resumo estruturado.
+- **Otimização Mobile-First & Botão Flutuante Verde WhatsApp:** Layout pensado para telas de 360–430px, carrossel horizontal de avaliações, abas roláveis, alvos de toque de 48px+ e botão oficial verde `#25D366` no canto inferior direito.
+- **Conformidade OAB & LGPD:** Conteúdo informativo sob o Provimento nº 205/2021 da OAB e modal funcional de Política de Privacidade & LGPD.
 
 ## Como Rodar Localmente
 
@@ -39,7 +35,7 @@ npm run preview
 ## Personalização Rápida
 
 Edite `SITE_CONFIG` em `src/data/siteContent.ts` para atualizar:
-- `oabLabel`: número completo da OAB/SC
+- `oabLabel`: número completo da inscrição na OAB/SC
 - `email`: e-mail institucional
-- `instagramUrl`: perfil do Instagram
-- `officeHours`: horários de atendimento
+- `instagramUrl`: link do Instagram
+- `officeHours`: horários de atendimento presencial e online

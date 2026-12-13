@@ -1,200 +1,224 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRight, MapPin, ShieldCheck, Star } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, MapPin, ShieldCheck, Star } from 'lucide-react';
 import { SITE_CONFIG, buildWhatsappUrl } from '../data/siteContent';
+
+const AUTHORITY_STRIP = [
+  {
+    value: '5.0 ★',
+    label: 'Avaliação no Google',
+    detail: 'Nota máxima em transparência e prazos',
+  },
+  {
+    value: 'SC',
+    label: 'Cartórios & Tribunais',
+    detail: 'Atuação extrajudicial ágil e judicial',
+  },
+  {
+    value: 'Litoral',
+    label: 'Costa Esmeralda',
+    detail: 'Porto Belo, Bombinhas, Itapema e região',
+  },
+  {
+    value: 'Direto',
+    label: 'Atendimento Titular',
+    detail: 'Presencial no Centro ou 100% online',
+  },
+];
 
 export function Hero() {
   return (
-    <section
-      id="inicio"
-      className="relative overflow-hidden bg-[#0B1926] pt-24 pb-14 sm:pt-28 sm:pb-20 lg:pt-32 lg:pb-24 text-[#F5F1EA]"
-    >
-      {/* Subtle Twilight Porto Belo / Costa Esmeralda Coastal Panorama Background */}
-      <div className="absolute inset-0">
-        <img
-          src="/images/hero-porto-belo.jpg"
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full object-cover object-center opacity-28"
-        />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(110deg, rgba(11,25,38,0.96) 0%, rgba(11,25,38,0.88) 48%, rgba(11,25,38,0.78) 100%)',
-          }}
-        />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(180deg, rgba(11,25,38,0.65) 0%, rgba(11,25,38,0.1) 45%, rgba(11,25,38,0.95) 100%)',
-          }}
-        />
-      </div>
+    <section id="inicio" className="relative bg-[#F4EFE6]">
+      {/* Top Cinematic Full-Bleed Costa Esmeralda Twilight Panorama */}
+      <div className="relative overflow-hidden bg-[#0F1E1C] text-[#F4EFE6] pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-28">
+        <div className="absolute inset-0">
+          <motion.img
+            src="/images/hero-porto-belo.jpg"
+            alt="Vista panorâmica ao entardecer da baía de Porto Belo e Costa Esmeralda em Santa Catarina"
+            initial={{ scale: 1.05 }}
+            animate={{ scale: 1.0 }}
+            transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
+            className="h-full w-full object-cover object-center"
+          />
+          {/* Art-directed emerald-obsidian atmospheric veil — preserves twilight emerald bay & warm horizon */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'linear-gradient(108deg, rgba(15,30,28,0.93) 0%, rgba(15,30,28,0.78) 46%, rgba(15,30,28,0.44) 100%)',
+            }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'linear-gradient(180deg, rgba(15,30,28,0.68) 0%, rgba(15,30,28,0.12) 45%, rgba(15,30,28,0.92) 100%)',
+            }}
+          />
+        </div>
 
-      <div className="relative z-10 mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-          {/* Left Column: Headline, Credentials & Primary CTAs */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-7"
-          >
-            {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.26em] text-[#C8A96E] uppercase">
-              <span className="h-px w-7 bg-[#C8A96E]/80" aria-hidden="true" />
-              <span>{SITE_CONFIG.regionLabel}</span>
-            </div>
+        <div className="relative z-10 mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+            {/* Left Editorial Headline & Conversion Path */}
+            <motion.div
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-7"
+            >
+              <div className="inline-flex items-center gap-2.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.26em] text-[#DEC292] uppercase">
+                <span className="h-1.5 w-1.5 rotate-45 bg-[#DEC292]" aria-hidden="true" />
+                <span>
+                  {SITE_CONFIG.regionLabel} · {SITE_CONFIG.oabLabel}
+                </span>
+              </div>
 
-            {/* Monumental Headline (Preserving Juliani's core promise with elevated serif typography) */}
-            <h1 className="mt-4 font-display text-[2.15rem] sm:text-5xl lg:text-[3.65rem] font-normal leading-[1.09] tracking-[-0.015em] text-[#F5F1EA]">
-              Segurança jurídica para regularizar seu imóvel, proteger seu patrimônio e{' '}
-              <span className="italic text-[#E4CFA3]">resguardar sua família.</span>
-            </h1>
+              <h1 className="mt-4 font-display text-[2.45rem] sm:text-5xl md:text-6xl lg:text-[4.3rem] font-normal leading-[1.03] tracking-[-0.02em] text-[#F4EFE6]">
+                Patrimônio regularizado.
+                <span className="block italic text-[#DEC292] mt-1">Família protegida.</span>
+              </h1>
 
-            {/* Mobile-First Compact Portrait Card right under Headline on small phones for instant human trust */}
-            <div className="mt-6 lg:hidden">
-              <div className="mx-auto max-w-[340px] border border-[#C8A96E]/35 bg-[#EAE3D6] p-2 shadow-[0_18px_45px_rgba(0,0,0,0.4)]">
-                <div className="relative aspect-[4/4.3] w-full overflow-hidden bg-[#C7C6C4]">
-                  <img
-                    src="/images/juliani-soares.jpg"
-                    alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
-                    className="portrait-hero h-full w-full object-cover object-top"
-                  />
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0B1926]/80 via-[#0B1926]/25 to-transparent" />
-                  <div className="absolute inset-x-3 bottom-2.5 flex items-end justify-between text-[#F5F1EA]">
+              {/* Mobile-First Editorial Portrait Card (Tightly framed right under H1 on phones) */}
+              <div className="mt-6 lg:hidden">
+                <div className="mx-auto max-w-[340px] border border-[#DEC292]/40 bg-[#F4EFE6] p-2 shadow-[0_22px_50px_rgba(0,0,0,0.45)]">
+                  <div className="relative aspect-[4/4.3] w-full overflow-hidden bg-[#C7C6C4]">
+                    <img
+                      src="/images/juliani-soares.jpg"
+                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
+                      className="portrait-refined h-full w-full object-cover object-top"
+                    />
+                    <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0F1E1C]/85 via-[#0F1E1C]/30 to-transparent" />
+                    <div className="absolute inset-x-3 bottom-3 flex items-end justify-between text-[#F4EFE6]">
+                      <div>
+                        <p className="font-display text-lg leading-tight font-medium">
+                          {SITE_CONFIG.attorneyName}
+                        </p>
+                        <p className="text-[10px] tracking-[0.18em] text-[#DEC292] uppercase">
+                          Direito Imobiliário · {SITE_CONFIG.oabLabel}
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1 bg-[#0F1E1C]/90 border border-[#DEC292]/55 px-2 py-1 text-[10px] font-semibold text-[#DEC292]">
+                        <Star className="h-3 w-3 fill-[#DEC292] text-[#DEC292]" />
+                        5.0
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p className="mt-5 sm:mt-6 max-w-xl text-[14.5px] sm:text-base leading-[1.78] text-[#F4EFE6]/84 font-light">
+                Segurança jurídica para regularizar seu imóvel, conduzir usucapião em cartório,
+                otimizar tributos e estruturar a sucessão familiar em{' '}
+                <strong className="font-medium text-[#F4EFE6]">
+                  Porto Belo/SC e Costa Esmeralda
+                </strong>
+                .
+              </p>
+
+              {/* High-Conversion Architectural CTAs */}
+              <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                <a
+                  href={buildWhatsappUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-signature inline-flex min-h-[52px] items-center justify-center gap-2.5 bg-[#DEC292] px-7 py-3.5 text-[11.5px] font-semibold tracking-[0.18em] text-[#0F1E1C] uppercase shadow-[0_14px_34px_rgba(0,0,0,0.3)] hover:bg-[#F4EFE6]"
+                >
+                  <span>Falar com Dra. Juliani</span>
+                  <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.85} />
+                </a>
+
+                <a
+                  href="#triagem"
+                  className="btn-signature inline-flex min-h-[52px] items-center justify-center gap-2 border border-[#F4EFE6]/40 bg-[#0F1E1C]/40 backdrop-blur-xs px-6 py-3.5 text-[11.5px] font-medium tracking-[0.18em] text-[#F4EFE6] uppercase hover:border-[#DEC292] hover:text-[#DEC292]"
+                >
+                  <span>Fazer Triagem em 30s</span>
+                  <ArrowDownRight className="h-4 w-4 shrink-0" strokeWidth={1.6} />
+                </a>
+              </div>
+
+              {/* Subtle Micro-Trust Line */}
+              <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#F4EFE6]/72 font-light">
+                <span className="inline-flex items-center gap-1.5">
+                  <ShieldCheck className="h-3.5 w-3.5 text-[#DEC292]" strokeWidth={1.6} />
+                  Sigilo profissional (OAB)
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-3.5 w-3.5 text-[#DEC292]" strokeWidth={1.6} />
+                  Centro de Porto Belo &amp; Online
+                </span>
+              </div>
+            </motion.div>
+
+            {/* Right Column (Desktop): Architectural Floating Portrait Frame of Dra. Juliani */}
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.9, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+              className="hidden lg:block lg:col-span-5"
+            >
+              <div className="relative mx-auto max-w-[430px]">
+                {/* Sculptural bronze architectural corner lines */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -top-5 -right-5 left-8 bottom-8 border border-[#DEC292]/45"
+                />
+
+                {/* Travertine Gallery Frame */}
+                <div className="relative bg-[#F4EFE6] p-3.5 shadow-[0_32px_80px_rgba(0,0,0,0.52)]">
+                  <div className="relative aspect-[4/4.8] w-full overflow-hidden bg-[#C7C6C4]">
+                    <img
+                      src="/images/juliani-soares.jpg"
+                      alt="Dra. Juliani Soares — Advogada Especialista em Direito Imobiliário e Patrimonial em Porto Belo/SC"
+                      className="portrait-refined h-full w-full object-cover object-top"
+                    />
+                    <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0F1E1C]/45 via-transparent to-transparent" />
+                  </div>
+
+                  {/* Signature Caption Plate */}
+                  <div className="mt-3.5 flex items-center justify-between border-t border-[#0F1E1C]/12 pt-3 px-1 text-[#0F1E1C]">
                     <div>
-                      <p className="font-display text-lg leading-tight font-medium">
+                      <p className="font-display text-[1.35rem] font-semibold leading-tight">
                         {SITE_CONFIG.attorneyName}
                       </p>
-                      <p className="text-[10px] tracking-[0.18em] text-[#E4CFA3] uppercase">
-                        Direito Imobiliário · {SITE_CONFIG.oabLabel}
+                      <p className="text-[10px] font-semibold tracking-[0.22em] text-[#8A693A] uppercase mt-0.5">
+                        Advogada Titular · {SITE_CONFIG.oabLabel}
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1 bg-[#0B1926]/85 border border-[#C8A96E]/50 px-2 py-1 text-[10px] font-semibold text-[#E4CFA3]">
-                      <Star className="h-3 w-3 fill-[#C8A96E] text-[#C8A96E]" />
-                      5.0
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <p className="mt-5 sm:mt-6 max-w-2xl text-[14.5px] sm:text-base leading-[1.75] text-[#F5F1EA]/82 font-light">
-              Atuação especializada em Direito Imobiliário, Regularização de Imóveis, Tributos e
-              Direito Sucessório em Porto Belo/SC e Litoral Catarinense. Soluções ágeis para
-              questões patrimoniais complexas.
-            </p>
-
-            {/* Primary & Secondary CTAs — Full-Width Thumb-Friendly on Mobile */}
-            <div className="mt-7 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-              <a
-                href={buildWhatsappUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-editorial inline-flex min-h-[52px] items-center justify-center gap-2.5 bg-[#C8A96E] px-6 sm:px-7 py-3.5 text-[11.5px] font-semibold tracking-[0.16em] text-[#0B1926] uppercase shadow-[0_12px_30px_rgba(200,169,110,0.22)] hover:bg-[#E4CFA3]"
-              >
-                <span>Falar com Dra. Juliani pelo WhatsApp</span>
-                <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.85} />
-              </a>
-
-              <a
-                href="#especialidades"
-                className="btn-editorial inline-flex min-h-[52px] items-center justify-center gap-2 border border-[#F5F1EA]/35 bg-[#12263A]/45 px-6 py-3.5 text-[11.5px] font-medium tracking-[0.16em] text-[#F5F1EA] uppercase hover:border-[#C8A96E] hover:text-[#E4CFA3]"
-              >
-                <span>Conhecer Especialidades</span>
-              </a>
-            </div>
-
-            {/* Refined 3-Point Credential Strip (Elevating Juliani's 3 trust bullets cleanly) */}
-            <div className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-[#F5F1EA]/16 pt-6">
-              <div className="flex items-start gap-2.5">
-                <Star
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A96E] fill-[#C8A96E]"
-                  strokeWidth={1.5}
-                />
-                <div>
-                  <p className="text-xs font-semibold text-[#F5F1EA]">5.0 no Google</p>
-                  <p className="text-[11.5px] text-[#F5F1EA]/68 font-light">
-                    Atendimento nota máxima
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-2.5">
-                <ShieldCheck
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A96E]"
-                  strokeWidth={1.6}
-                />
-                <div>
-                  <p className="text-xs font-semibold text-[#F5F1EA]">Regularização &amp; Usucapião</p>
-                  <p className="text-[11.5px] text-[#F5F1EA]/68 font-light">
-                    Especialista em cartórios de SC
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A96E]" strokeWidth={1.6} />
-                <div>
-                  <p className="text-xs font-semibold text-[#F5F1EA]">Presencial &amp; Online</p>
-                  <p className="text-[11.5px] text-[#F5F1EA]/68 font-light">
-                    Centro de Porto Belo e todo o país
-                  </p>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Right Column (Desktop): Art-Directed Editorial Portrait of Dra. Juliani Soares */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.85, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            className="hidden lg:block lg:col-span-5"
-          >
-            <div className="relative mx-auto max-w-[445px]">
-              {/* Architectural offset champagne hairline */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -top-4 -right-4 left-6 bottom-6 border border-[#C8A96E]/45"
-              />
-
-              {/* Warm Limestone Museum Mat harmonizing her studio portrait seamlessly against deep navy */}
-              <div className="relative bg-[#EAE3D6] p-3.5 shadow-[0_28px_70px_rgba(0,0,0,0.5)]">
-                <div className="relative aspect-[4/4.85] w-full overflow-hidden bg-[#C7C6C4]">
-                  <img
-                    src="/images/juliani-soares.jpg"
-                    alt="Retrato da Dra. Juliani Soares, advogada titular em Porto Belo/SC"
-                    className="portrait-hero h-full w-full object-cover object-top"
-                  />
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0B1926]/45 via-transparent to-transparent" />
-                </div>
-
-                {/* Engraved Editorial Plate */}
-                <div className="mt-3.5 flex items-center justify-between border-t border-[#0B1926]/14 pt-3 px-1 text-[#0B1926]">
-                  <div>
-                    <p className="font-display text-xl font-semibold leading-tight">
-                      {SITE_CONFIG.attorneyName}
-                    </p>
-                    <p className="text-[10px] font-semibold tracking-[0.2em] text-[#8E6E3A] uppercase mt-0.5">
-                      Advogada Titular · {SITE_CONFIG.oabLabel}
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <div className="inline-flex items-center gap-1 text-xs font-semibold text-[#0B1926]">
-                      <Star className="h-3.5 w-3.5 fill-[#C8A96E] text-[#C8A96E]" />
-                      <span>5.0</span>
+                    <div className="border-l border-[#0F1E1C]/12 pl-4 text-right">
+                      <div className="inline-flex items-center gap-1 text-xs font-semibold text-[#0F1E1C]">
+                        <Star className="h-3.5 w-3.5 fill-[#B8925A] text-[#B8925A]" />
+                        <span>5.0</span>
+                      </div>
+                      <p className="text-[9.5px] tracking-[0.18em] text-[#525E5B] uppercase">
+                        Google
+                      </p>
                     </div>
-                    <p className="text-[9.5px] tracking-[0.16em] text-[#52606E] uppercase">
-                      Google
-                    </p>
                   </div>
                 </div>
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
+        </div>
+      </div>
+
+      {/* Architectural Authority Strip bridging Hero to Content */}
+      <div className="border-b border-[#0F1E1C]/12 bg-[#EAE2D4]">
+        <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-x-0 sm:divide-x divide-[#0F1E1C]/12">
+            {AUTHORITY_STRIP.map((item) => (
+              <div key={item.label} className="py-5 sm:py-6 px-3 sm:px-6 first:pl-0 last:pr-0">
+                <p className="font-display text-2xl sm:text-3xl font-medium text-[#0F1E1C] leading-none">
+                  {item.value}
+                </p>
+                <p className="mt-1.5 text-[11px] font-semibold tracking-[0.16em] text-[#8A693A] uppercase">
+                  {item.label}
+                </p>
+                <p className="mt-1 text-xs text-[#525E5B] font-light leading-snug">
+                  {item.detail}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
